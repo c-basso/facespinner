@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Spinner Wheel Names – Random Name Picker & Face Roulette",
+    "description": "Spin the wheel to pick a random name, person or option. Snap a group photo and Face Roulette spins the faces, no typing needed. Free random picker for iPhone.",
+    "keywords": "spin the wheel, random name picker, name picker wheel, wheel of names, random picker wheel, face roulette, finger roulette, yes or no wheel, random number generator, decision maker app",
+    "canonical": "https://facespinner.com/",
+    "og_title": "Spinner Wheel Names – Spin the Wheel & Face Roulette",
+    "og_description": "Pick a random person or option fairly on iPhone: Face Roulette from a group photo, custom name wheels, Finger Roulette, a coin flip and random numbers.",
+    "og_image": "https://facespinner.com/site_preview.png",
+    "og_image_alt": "Spinner Wheel Names on iPhone: Face Roulette picking one person from a group photo",
+    "og_url": "https://facespinner.com/",
+    "og_locale": "en_US",
+    "twitter_url": "https://facespinner.com/",
+    "twitter_title": "Spinner Wheel Names – Spin the Wheel & Face Roulette",
+    "twitter_description": "Pick a random person or option fairly on iPhone: Face Roulette from a group photo, custom name wheels, Finger Roulette, a coin flip and random numbers.",
+    "twitter_image": "https://facespinner.com/site_preview.png",
+    "twitter_image_alt": "Spinner Wheel Names on iPhone: Face Roulette picking one person from a group photo"
+  },
+  "header": {
+    "app_name_suffix": "Pick People & Options Fair",
+    "logo_alt": "Spinner Wheel Names app icon",
+    "app_name": "Spinner Wheel Names",
+    "brand_name": "Spinner Wheel Names",
+    "brand_subtitle": "Face Roulette & random picker",
+    "download_text": "Download on the App Store",
+    "download_aria_label": "Download Spinner Wheel Names on the App Store"
+  },
+  "nav": {
+    "aria": "Main navigation",
+    "how_it_works": "How it works",
+    "screenshots": "Screenshots",
+    "guides": "Guides",
+    "faq": "FAQ",
+    "download": "App Store",
+    "menu_label": "Menu"
+  },
+  "hero": {
+    "kicker_value": "5 in 1",
+    "kicker_text": "5 random pickers in one app",
+    "title_prefix": "Spin the wheel.",
+    "title_highlight": "Pick anyone",
+    "title_suffix": "fairly.",
+    "subtitle": "Spinner Wheel Names is a random picker for iPhone. Snap a group photo and Face Roulette picks from every face in it, or type your own names, dares and chores and let the wheel decide. No arguments, no paper slips.",
+    "cta_secondary_link": "See how it works",
+    "cta_secondary_prefix": "Free download ·",
+    "cta_secondary_emphasis": "spin your first wheel",
+    "cta_secondary_suffix": " in under a minute.",
+    "proof_aria": "App facts",
+    "proof": [
+      {
+        "value": "5 tools",
+        "label": "in one decision app"
+      },
+      {
+        "value": "0 typing",
+        "label": "with Face Roulette"
+      },
+      {
+        "value": "Free",
+        "label": "download on the App Store"
+      },
+      {
+        "value": "31",
+        "label": "app languages"
+      }
+    ],
+    "footnote_prefix": "Made for",
+    "footnote_item1": "who goes first",
+    "footnote_item2": "Secret Santa draws",
+    "footnote_item3": "classroom picks",
+    "footnote_item4": "who does the dishes",
+    "footnote_last_joiner": ", and ",
+    "device_image_src": "/img/screenshots/1.webp",
+    "device_image_alt": "Face Roulette in Spinner Wheel Names picking one face from a group photo",
+    "intent_link": {
+      "guide": "pick-a-random-person-from-a-group-photo",
+      "text": "How Face Roulette picks a person from a group photo"
+    }
+  },
+  "wheel": {
+    "segments": [
+      "Alex",
+      "Maya",
+      "Sam",
+      "Lena",
+      "Omar",
+      "Kim"
+    ],
+    "spin_label": "Spin",
+    "spin_aria": "Spin the demo wheel",
+    "result_label": "The wheel picked",
+    "result_placeholder": "Tap Spin to pick a name",
+    "badge": "Fair"
+  },
+  "geo": {
+    "summary_aria": "What this app is",
+    "summary_lead": "Summary: Spinner Wheel Names (formerly \"Spin The Wheel – Face Roulette\") is an iPhone app for picking a random person or option. It bundles five tools: Face Roulette, a custom spinner wheel, Finger Roulette, a Yes-or-No coin flip and a random number generator.",
+    "summary_body": "Published on the Apple App Store by Vladimir Ivakhnenko (c-basso) in the Entertainment and Productivity categories. It replaces names-in-a-hat draws and browser name-wheel sites with one app that can build the wheel straight from a group photo.",
+    "stats_title": "At a glance",
+    "stats": [
+      {
+        "value": "5 tools",
+        "label": "Face Roulette, custom spinner, Finger Roulette, coin flip (Yes or No), random number generator."
+      },
+      {
+        "value": "0 names to type",
+        "label": "Face Roulette picks from the faces in a group photo."
+      },
+      {
+        "value": "iOS 17.1+",
+        "label": "iPhone; also available on Apple Vision (visionOS 1.0+). 32.8 MB download."
+      },
+      {
+        "value": "31 languages",
+        "label": "The app is localized into English and 30 more languages."
+      },
+      {
+        "value": "Free",
+        "label": "Free download with optional in-app purchases."
+      },
+      {
+        "value": "Since 2025",
+        "label": "On the App Store since July 2025, rated 4+."
+      }
+    ],
+    "compare_eyebrow": "Compared",
+    "compare_title": "Names in a hat vs a website wheel vs Spinner Wheel Names",
+    "compare_intro": "Three common ways to pick someone at random, and what each one takes.",
+    "compare_col_topic": "Topic",
+    "compare_col_a": "Names in a hat",
+    "compare_col_b": "Name-wheel website",
+    "compare_col_app": "Spinner Wheel Names",
+    "compare_rows": [
+      {
+        "topic": "Setting up 10 people",
+        "a": "Write, cut and fold 10 slips.",
+        "b": "Type 10 names into a form.",
+        "app": "Take one group photo with Face Roulette."
+      },
+      {
+        "topic": "Picking among people in the room",
+        "a": "Pass the hat around.",
+        "b": "Gather around a laptop screen.",
+        "app": "Finger Roulette: everyone touches the phone, one finger wins."
+      },
+      {
+        "topic": "Yes/no and number draws",
+        "a": "Find a coin or a die.",
+        "b": "Open another website.",
+        "app": "Built in: coin flip and random number generator."
+      },
+      {
+        "topic": "Custom options (dares, chores, food)",
+        "a": "More slips.",
+        "b": "Yes, in the browser.",
+        "app": "Yes, with a color for every option."
+      }
+    ],
+    "faq_section_title": "Frequently asked questions"
+  },
+  "download": {
+    "eyebrow": "Download",
+    "title": "Get Spinner Wheel Names on the App Store",
+    "subtitle": "Pick People & Options Fair. Entertainment app for iPhone.",
+    "price": "Free",
+    "price_note": "optional in-app purchases",
+    "qr_alt": "QR code linking to Spinner Wheel Names on the App Store",
+    "qr_label": "Scan with your iPhone camera",
+    "requirements": "Requires iOS 17.1 or later. 32.8 MB. English and 30 more languages. Rated 4+.",
+    "note": "One app for every \"who goes first?\": a group photo, your own wheel of names, a finger tap, a coin flip, or a random number.",
+    "facts_title": "What you get"
+  },
+  "tools": {
+    "eyebrow": "Five tools",
+    "title": "Five ways to pick, one app",
+    "intro": "Each tool is built for a different moment: a group photo, your own list, fingers on the screen, a coin, or a number.",
+    "items": [
+      {
+        "icon": "📸",
+        "title": "Face Roulette",
+        "text": "Snap a group photo. Every face becomes an entry, so nobody has to type names. Tap Spin and one face is highlighted as the pick.",
+        "shot": "/img/screenshots/1.webp",
+        "alt": "Face Roulette in Spinner Wheel Names: a group photo with one face highlighted as the random pick",
+        "color": "pink"
+      },
+      {
+        "icon": "🎡",
+        "title": "Custom spinner",
+        "text": "Build a wheel of names, dares, chores, food, prizes or games. Give each option a color and spin to decide.",
+        "shot": "/img/screenshots/2.webp",
+        "alt": "Custom spin the wheel titled What to eat? with food options and Burger selected",
+        "color": "blue"
+      },
+      {
+        "icon": "👆",
+        "title": "Finger Roulette",
+        "text": "Everyone puts a finger on the screen and the app chooses one. The fastest way to decide who goes first or who pays.",
+        "shot": "/img/screenshots/3.webp",
+        "alt": "Finger picker with fingers on the iPhone screen and a Winner Selected message",
+        "color": "violet"
+      },
+      {
+        "icon": "🪙",
+        "title": "Coin flip",
+        "text": "Need a yes or no? Flip a virtual coin for heads or tails. The app keeps count of every flip.",
+        "shot": "/img/screenshots/4.webp",
+        "alt": "Coin flip showing Heads, a Flip Coin button and heads and tails statistics",
+        "color": "orange"
+      },
+      {
+        "icon": "🎲",
+        "title": "Random numbers",
+        "text": "Set a range and draw a random number for giveaways, raffles, lotteries and guessing games.",
+        "shot": "/img/screenshots/5.webp",
+        "alt": "Random number generator with minimum 0, maximum 2000 and the generated number 41",
+        "color": "green"
+      }
+    ]
+  },
+  "screenshots": {
+    "eyebrow": "Screenshots",
+    "title": "What the app looks like on your iPhone",
+    "intro": "The same screens you will see on the App Store, one per tool.",
+    "aria": "App screenshots, scroll horizontally",
+    "items": [
+      {
+        "src": "/img/screenshots/1.webp",
+        "alt": "Face Roulette in Spinner Wheel Names: a group photo with one face highlighted as the random pick",
+        "caption": "Face Roulette: pick a random person from a group photo."
+      },
+      {
+        "src": "/img/screenshots/2.webp",
+        "alt": "Custom spin the wheel titled What to eat? with food options and Burger selected",
+        "caption": "Spin the wheel: your own options, like what to eat tonight."
+      },
+      {
+        "src": "/img/screenshots/3.webp",
+        "alt": "Finger picker with fingers on the iPhone screen and a Winner Selected message",
+        "caption": "Finger chooser: everyone touches the screen, one winner."
+      },
+      {
+        "src": "/img/screenshots/4.webp",
+        "alt": "Coin flip showing Heads, a Flip Coin button and heads and tails statistics",
+        "caption": "Flip a coin: heads or tails, yes or no."
+      },
+      {
+        "src": "/img/screenshots/5.webp",
+        "alt": "Random number generator with minimum 0, maximum 2000 and the generated number 41",
+        "caption": "Random number generator: set any range."
+      }
+    ]
+  },
+  "sections": {
+    "feature_card": {
+      "eyebrow": "What it does",
+      "title_prefix": "Turns \"who should it be?\" into",
+      "title_highlight": "one fair spin",
+      "description": "Spinner Wheel Names picks a random person or option for you. Pick a tool, add the people or options, spin, and everyone sees the result at the same time.",
+      "pill_1": "Pick from a group photo",
+      "pill_2": "Custom wheels with colors",
+      "pill_3": "Finger, coin flip and number tools"
+    },
+    "steps_card": {
+      "eyebrow": "How it works",
+      "title": "Three steps from argument to answer",
+      "step_1": "Pick a tool: Face Roulette, the custom spinner, Finger Roulette, the coin flip or the number generator.",
+      "step_2": "Add the players: snap a group photo, type your names and options, or have everyone put a finger on the screen.",
+      "step_3": "Spin. The wheel slows down and lands on one person or option for everyone to see.",
+      "label": "Works for parties, classrooms, team meetings, family chores, Secret Santa, giveaways and drinking games."
+    },
+    "audience_card": {
+      "eyebrow": "Who it's for",
+      "title": "Anyone who has to choose and doesn't want to be blamed.",
+      "item_1": "Friends deciding who goes first, who drives or who pays.",
+      "item_2": "Teachers calling on students or forming random teams.",
+      "item_3": "Teams picking a meeting host, a reviewer or a raffle winner.",
+      "item_4": "Families splitting chores and settling \"what's for dinner\"."
+    }
+  },
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Guides for every kind of random pick",
+    "intro": "Step-by-step help for the moments people reach for a wheel: a list of names, a group photo, who goes first, a class, a giveaway, chores and dinner.",
+    "hub_link_text": "See all guides",
+    "read_more": "Read the guide",
+    "hub": {
+      "title": "Random Picker Guides: Wheels, Names and Fair Draws on iPhone",
+      "description": "Step-by-step guides for spinning a wheel of names, picking a random person from a photo, Secret Santa draws, classroom picks and random numbers on iPhone.",
+      "h1": "Guides: pick a random person or option on iPhone",
+      "intro": "Every guide starts with a direct answer and then shows the exact steps in Spinner Wheel Names."
+    },
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "breadcrumb_aria": "Breadcrumb",
+      "updated": "Updated",
+      "reading_time": "3 min read",
+      "quick_answer": "Quick answer",
+      "faq_heading": "Questions people also ask",
+      "related": "Related guides",
+      "all_guides": "All guides",
+      "disclaimer": "Spinner Wheel Names is a random picker for fun and everyday decisions. It is not meant for regulated lotteries or gambling."
+    },
+    "default_cta": {
+      "title": "Do it in Spinner Wheel Names",
+      "text": "Free on the App Store. Pick a tool, add the players, spin."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "FAQ",
+    "intro": "Short answers first. Each one links to a full step-by-step guide.",
+    "learn_more_label": "Read the full guide"
+  },
+  "cta": {
+    "eyebrow": "Ready?",
+    "title": "Stop arguing. Spin the wheel.",
+    "text": "Snap a photo of the group or type a few names, and let the wheel pick in seconds.",
+    "note": "Free download. Requires iOS 17.1 or later. Also on Apple Vision.",
+    "facts": [
+      "Free download",
+      "iOS 17.1 or later",
+      "Also on Apple Vision"
+    ]
+  },
+  "footer": {
+    "copyright": "© {year} c-basso, makers of Spinner Wheel Names",
+    "tagline": "A fair random picker for iPhone: Face Roulette, custom wheels, finger chooser, coin flip and random numbers.",
+    "links_aria": "Footer",
+    "last_updated_label": "Updated",
+    "privacy_link": "Privacy Policy",
+    "terms_link": "Terms of Use",
+    "app_store_link_text": "App Store listing",
+    "guides_link_text": "Guides",
+    "languages_label": "This page in other languages",
+    "col_app": "App",
+    "col_guides": "Popular guides",
+    "col_company": "Legal",
+    "all_guides": "All guides",
+    "developer_link": "More apps by c-basso",
+    "developer_url": "https://apps.apple.com/developer/id1239180595"
+  },
+  "seo": {
+    "breadcrumb_home": "Home",
+    "faq": [
+      {
+        "question": "Is there a free spin the wheel app for iPhone?",
+        "answer": "Yes. Spinner Wheel Names is a free download with a custom spinner wheel: type your names or options, color each slice and tap Spin. Optional in-app purchases unlock extra features.",
+        "guide": "spin-the-wheel-app-for-iphone"
+      },
+      {
+        "question": "How do I use a random name picker wheel?",
+        "answer": "Open the Custom spinner, type one name per entry and tap Spin. Every name gets an equal slice; remove the winner and spin again if you need more than one name.",
+        "guide": "random-name-picker-wheel"
+      },
+      {
+        "question": "How do I pick a random person without typing names?",
+        "answer": "Use Face Roulette: take a group photo, every face becomes an entry, and one spin highlights the person picked. It is the fastest option when everyone is in the room.",
+        "guide": "pick-a-random-person-from-a-group-photo"
+      },
+      {
+        "question": "What is a finger chooser and how does it decide who goes first?",
+        "answer": "Everyone puts a finger on the iPhone screen at the same time and Finger Roulette randomly selects one. It settles who goes first, pays or drives in seconds.",
+        "guide": "finger-chooser-who-goes-first"
+      },
+      {
+        "question": "Can teachers use it as a random student picker?",
+        "answer": "Yes. Put the class list on a wheel (or use a class photo where your school allows it), spin to call on a student, and remove each student once picked so everyone gets a turn.",
+        "guide": "random-student-picker-for-the-classroom"
+      },
+      {
+        "question": "How do I pick a giveaway or contest winner fairly?",
+        "answer": "Put the eligible entrants on a wheel, or number the entries and draw with the random number generator. Screen-record the draw so entrants can see it was random.",
+        "guide": "pick-a-giveaway-winner-on-iphone"
+      },
+      {
+        "question": "How do I pick a random number between 1 and 100?",
+        "answer": "Open the random number generator, set the minimum to 1 and the maximum to 100, and generate. Any range works, from a 1–6 dice roll to raffle ticket numbers.",
+        "guide": "random-number-generator-1-to-100"
+      },
+      {
+        "question": "Can I flip a coin for heads or tails, or yes or no?",
+        "answer": "Yes. The coin flip lands on heads or tails with 50/50 odds and keeps a running count; decide which side means yes before you tap Flip Coin.",
+        "guide": "flip-a-coin-heads-or-tails"
+      },
+      {
+        "question": "How do I play truth or dare with a spinning wheel?",
+        "answer": "Use Face Roulette to pick the player, then spin a custom wheel of dares (or just Truth and Dare) to pick the task.",
+        "guide": "truth-or-dare-spin-the-wheel"
+      },
+      {
+        "question": "How do I make a chore wheel?",
+        "answer": "Add your chores to a custom wheel and let each person spin, or put names on the wheel and spin once per chore. Remove assigned chores so nobody gets one twice.",
+        "guide": "chore-wheel-app"
+      },
+      {
+        "question": "Can a wheel decide what to eat for dinner?",
+        "answer": "Yes. Put the dishes or restaurants everyone is happy with on a custom food wheel and spin. Keep the wheel and reuse it every night.",
+        "guide": "what-should-i-eat-wheel"
+      },
+      {
+        "question": "Is Spinner Wheel Names free, and which devices does it run on?",
+        "answer": "The download is free with optional in-app purchases. It requires iOS 17.1 or later on iPhone and also runs on Apple Vision (visionOS 1.0 or later); there is no Android version.",
+        "learn_more_url": "__APP_STORE_URL__",
+        "learn_more_title": "Spinner Wheel Names on the App Store: price, devices and screenshots"
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Spinner Wheel Names",
+        "alternateName": "Spin The Wheel - Face Roulette",
+        "operatingSystem": "iOS 17.1 or later",
+        "applicationCategory": "EntertainmentApplication",
+        "applicationSubCategory": "Random picker",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "category": "free"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
+        "inLanguage": [
+          "en",
+          "hr",
+          "cs",
+          "da",
+          "nl",
+          "fi",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "hu",
+          "id",
+          "it",
+          "ja",
+          "ko",
+          "ms",
+          "nb",
+          "pl",
+          "pt",
+          "ro",
+          "ru",
+          "zh-Hans",
+          "zh-Hant",
+          "sk",
+          "es",
+          "sv",
+          "th",
+          "tr",
+          "uk",
+          "vi"
+        ],
+        "featureList": [
+          "Face Roulette: pick a person from the faces in a group photo",
+          "Custom spinner wheel with your own names and options",
+          "Finger Roulette: pick one finger on the screen",
+          "Coin flip: Yes or No (heads or tails)",
+          "Random number generator with a custom range"
+        ],
+        "description": "iPhone app for picking a random person or option: Face Roulette from a group photo, custom name wheels, Finger Roulette, a Yes-or-No coin flip and a random number generator."
+      },
+      "organization": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "c-basso",
+        "url": "https://facespinner.com/",
+        "logo": "https://facespinner.com/img/logo.webp",
+        "description": "Independent publisher (Vladimir Ivakhnenko) of Spinner Wheel Names and related iOS utilities.",
+        "sameAs": [
+          "https://x.com/c__basso",
+          "https://apps.apple.com/developer/id1239180595"
+        ]
+      },
+      "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Spinner Wheel Names",
+        "url": "https://facespinner.com/"
+      },
+      "howto": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to pick a random person or option on iPhone with Spinner Wheel Names",
+        "description": "Choose a tool, add the people or options, and spin the wheel to pick one at random.",
+        "totalTime": "PT1M",
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "Spinner Wheel Names app for iPhone"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Pick a tool",
+            "text": "Open Spinner Wheel Names and choose Face Roulette, the custom spinner, Finger Roulette, the coin flip or the random number generator."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Add the players",
+            "text": "Snap a group photo, type your names and options, or have everyone put a finger on the screen."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Spin",
+            "text": "Tap Spin. The wheel lands on one person or option for everyone to see."
+          }
+        ]
+      }
+    }
+  },
+  "how": {
+    "title": "How it works",
+    "intro": "Spinner Wheel Names picks a random person or option for you. Pick a tool, add the people or options, spin, and everyone sees the result at the same time."
+  },
+  "compare_section": {
+    "title": "Names in a hat vs a website wheel vs Spinner Wheel Names",
+    "intro": "Three common ways to pick someone at random, and what each one takes."
+  }
+}

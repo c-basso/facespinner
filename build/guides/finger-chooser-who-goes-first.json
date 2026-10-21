@@ -1,0 +1,121 @@
+{
+  "priority": 4,
+  "keyword": "finger chooser",
+  "keywords": "finger chooser, finger picker, who goes first app, finger roulette, chwazi alternative, touch the screen random picker, finger chooser game, finger picker dares, finger chooser truth or dare",
+  "title": "Finger Chooser App: Decide Who Goes First in Seconds",
+  "description": "Everyone puts a finger on the iPhone screen and Finger Roulette picks one at random. The quickest way to decide who goes first, who pays or who drives.",
+  "h1": "Finger chooser: decide who goes first by touching the screen",
+  "eyebrow": "Finger Roulette",
+  "card_title": "Finger chooser: who goes first",
+  "card_summary": "Everyone touches the screen, one finger is picked. Faster than any wheel.",
+  "quick_answer": "Open Finger Roulette in Spinner Wheel Names and lay the phone on the table. Everyone puts one finger on the screen at the same time and keeps it there; the app then randomly selects one finger. That person goes first (or pays, drives, deals). No names, no setup.",
+  "intro": [
+    "Board games, card games and dinner bills all start with the same question: who goes first? A finger chooser answers it in seconds because there is nothing to set up: the players are the entries.",
+    "Finger Roulette is one of five tools in Spinner Wheel Names, so the same app also covers wheels, yes/no answers and random numbers."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Finger Roulette with several fingers on the iPhone screen and one selected",
+    "caption": "Finger Roulette: every finger is an entry, one is chosen."
+  },
+  "sections": [
+    {
+      "heading": "Best uses for a finger chooser",
+      "list": [
+        "Who starts a board or card game.",
+        "Who pays for coffee or drives home.",
+        "Who picks the movie or the next song.",
+        "Splitting into two teams: pick captains first."
+      ],
+      "paragraphs": []
+    },
+    {
+      "heading": "Finger chooser games and dares",
+      "paragraphs": [
+        "The most popular use of a finger chooser is as a party game: everyone touches the screen, and whoever is picked answers a question or does a dare. Pair Finger Roulette with a custom wheel of dares in the same app and you have a complete game with no cards or paper."
+      ]
+    },
+    {
+      "heading": "How many people can play?",
+      "paragraphs": [
+        "As many fingers as fit comfortably on the screen. On an iPhone that is a small group around a table; for a whole class or a big party, Face Roulette or a wheel of names works better."
+      ]
+    },
+    {
+      "heading": "Finger chooser vs wheel",
+      "table": {
+        "head": [
+          "",
+          "Finger Roulette",
+          "Wheel"
+        ],
+        "rows": [
+          [
+            "Setup",
+            "None",
+            "Type names or take a photo"
+          ],
+          [
+            "Best group size",
+            "Small group at one phone",
+            "Any size"
+          ],
+          [
+            "Feels like",
+            "A quick reflex game",
+            "A show everyone watches"
+          ]
+        ]
+      },
+      "paragraphs": []
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: Finger Roulette",
+    "intro": "Put the phone flat on the table first.",
+    "total_time": "PT10S",
+    "items": [
+      {
+        "name": "Open Finger Roulette",
+        "text": "In Spinner Wheel Names, choose Finger Roulette."
+      },
+      {
+        "name": "Everyone touches the screen",
+        "text": "Each player places one finger on the screen and holds it still."
+      },
+      {
+        "name": "Wait for the pick",
+        "text": "The app randomly selects one finger. Lift your fingers once the result is shown."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Lay the phone flat so nobody accidentally lifts a finger.",
+      "One finger per person; agree on that before you start.",
+      "Play again with the winner sitting out to get a full turn order."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is there a finger chooser app for iPhone?",
+      "answer": "Yes. Spinner Wheel Names includes Finger Roulette, plus a spinning wheel, Face Roulette, a coin flip and a random number generator."
+    },
+    {
+      "question": "Is the finger chooser random?",
+      "answer": "Yes. Every finger on the screen has the same chance."
+    },
+    {
+      "question": "Can I use it to make teams?",
+      "answer": "Use it to pick two captains, then let the captains choose, or spin a wheel of names for each slot."
+    }
+  ],
+  "related": [
+    "spin-the-wheel-app-for-iphone",
+    "flip-a-coin-heads-or-tails",
+    "truth-or-dare-spin-the-wheel"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

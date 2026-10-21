@@ -1,0 +1,97 @@
+{
+  "priority": 5,
+  "keyword": "random student picker",
+  "keywords": "random student picker, random name picker for classroom, pick a random student, classroom name wheel, cold calling picker, teacher random picker app",
+  "title": "Random Student Picker for the Classroom (iPhone Wheel)",
+  "description": "Call on students fairly with a wheel: type your class list once, or snap a photo of the class with Face Roulette. A free random student picker for iPhone.",
+  "h1": "Random student picker: call on students fairly with a wheel",
+  "eyebrow": "Classroom",
+  "card_title": "Random student picker",
+  "card_summary": "A visible, fair way to call on students, choose presenters and form groups.",
+  "quick_answer": "Make a wheel of your class in Spinner Wheel Names: type the student names into the Custom spinner, or, if photos are allowed in your school, take a class photo for Face Roulette. Tap Spin and the wheel picks a student, with every name on an equal slice. Remove each picked student to make sure everyone gets a turn.",
+  "intro": [
+    "Random calling keeps every student ready to answer and takes the \"teacher always picks the same kids\" complaint off the table. A wheel makes that randomness visible, which students accept far more readily than a teacher simply choosing.",
+    "This guide shows how to set it up on an iPhone in a minute and how to use it for questions, presentations and groups."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Wheel of student names in Spinner Wheel Names",
+    "caption": "A class list on the wheel: every student has the same chance."
+  },
+  "sections": [
+    {
+      "heading": "Ways teachers use a random picker",
+      "list": [
+        "Cold calling during questioning.",
+        "Choosing the order of presentations.",
+        "Picking a helper, line leader or reader.",
+        "Drawing a random number for a homework question or seat."
+      ],
+      "paragraphs": []
+    },
+    {
+      "heading": "Making it fair and kind",
+      "paragraphs": [
+        "Remove each student once picked so the turns go round the whole class. Give a \"phone a friend\" option so that being picked never feels like a trap. Mirror the phone to the board if you can; seeing the wheel spin is half the engagement."
+      ]
+    },
+    {
+      "heading": "Privacy note for Face Roulette",
+      "paragraphs": [
+        "Face Roulette needs a photo of the students. Follow your school photo policy; the typed-names wheel works for any class without a photo."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: set up a class wheel",
+    "intro": "Do this once per class.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open the Custom spinner",
+        "text": "In Spinner Wheel Names, start a custom wheel."
+      },
+      {
+        "name": "Add the class list",
+        "text": "Type each student name as an entry."
+      },
+      {
+        "name": "Spin to call on a student",
+        "text": "Tap Spin; the wheel stops on one student."
+      },
+      {
+        "name": "Remove and repeat",
+        "text": "Remove the picked student before the next spin so everyone gets a turn."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Classroom tips",
+    "items": [
+      "Use first names only on the wheel.",
+      "Keep one wheel per class.",
+      "Need a number instead (page, question, seat)? Use the random number generator."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is there a random name picker for teachers on iPhone?",
+      "answer": "Yes. Spinner Wheel Names lets you build a wheel of student names, or use Face Roulette with a class photo where your school allows it."
+    },
+    {
+      "question": "How do I make sure every student gets picked?",
+      "answer": "Remove each student from the wheel after they are picked and keep spinning until the wheel is empty."
+    },
+    {
+      "question": "Can the whole class see the result?",
+      "answer": "Yes, the wheel shows the pick on screen; mirror the phone to a projector so everyone can watch."
+    }
+  ],
+  "related": [
+    "random-name-picker-wheel",
+    "pick-a-random-person-from-a-group-photo",
+    "random-number-generator-1-to-100"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

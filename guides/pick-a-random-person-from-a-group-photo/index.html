@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Pick a Random Person From a Group Photo (Face Roulette)</title>
+    <meta
+      name="description"
+      content="Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step."
+    />
+    <!-- App Store Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6747451527" />
+    <!-- Core SEO -->
+    <meta name="keywords" content="face roulette, pick a random person from a photo, random person picker, face picker app, random face picker, choose a random person in a group" />
+    <meta name="author" content="c-basso" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <link rel="canonical" href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM / AI summary of this site"
+    />
+
+    <!-- Alternate Language Links -->
+    
+    <link rel="alternate" hreflang="en" href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/" />
+    
+    <link rel="alternate" hreflang="x-default" href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/" />
+
+    <!-- PWA & Theming -->
+    <meta name="theme-color" content="#ff2e7e" />
+    <meta name="msapplication-TileColor" content="#ff2e7e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="How to pick a random person from a group photo" />
+    <meta property="og:description" content="Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step." />
+    <meta property="og:image" content="https://facespinner.com/site_preview.png" />
+    <meta property="og:image:alt" content="Face Roulette in Spinner Wheel Names with a group photo and the selected face highlighted" />
+    <meta property="og:image:width" content="1026" />
+    <meta property="og:image:height" content="539" />
+    <meta property="og:logo" content="https://facespinner.com/img/logo.webp" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/" />
+    <meta property="og:site_name" content="Spinner Wheel Names" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/" />
+    <meta name="twitter:title" content="How to pick a random person from a group photo" />
+    <meta name="twitter:description" content="Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step." />
+    <meta name="twitter:image" content="https://facespinner.com/site_preview.png" />
+    <meta name="twitter:image:width" content="1026" />
+    <meta name="twitter:image:height" content="539" />
+
+    <link rel="preconnect" href="https://apps.apple.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://mc.yandex.ru" />
+    <link rel="dns-prefetch" href="https://apps.apple.com" />
+    <link rel="dns-prefetch" href="https://mc.yandex.ru" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/img/favicon.svg" color="#ff2e7e" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png" />
+    <!-- Application Name -->
+    <meta name="application-name" content="Spinner Wheel Names – Pick People & Options Fair" />
+
+    <link
+      rel="stylesheet"
+      href="/style.css?v=1792595276907"
+    />
+    <script>document.documentElement.classList.add('js');</script>
+    <!-- dev-links: on localhost / LAN dev servers, point absolute site links at the local copy (no effect in production) -->
+    <script>
+      (function () {
+        var h = location.hostname;
+        var isDev = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '0.0.0.0' ||
+          /\.(local|localhost|test)$/.test(h) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(h);
+        if (!isDev) return;
+        var SITE = 'https://facespinner.com';
+        var sel = 'a[href^="' + SITE + '"]';
+        function fix(root) {
+          root.querySelectorAll(sel).forEach(function (a) {
+            a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+          });
+        }
+        document.addEventListener('DOMContentLoaded', function () { fix(document); });
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest(sel);
+          if (a) a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+        }, true);
+      })();
+    </script>
+
+  </head>
+  <body class="page-guide">
+      <header class="site-header">
+        <a class="brand" href="https://facespinner.com/">
+          <img class="brand-icon" src="/img/logo.webp" alt="" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-name">Spinner Wheel Names</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="https://facespinner.com/#screenshots">Screenshots</a>
+          <a href="https://facespinner.com/#how-it-works">How it works</a>
+          <a href="https://facespinner.com/guides/">Guides</a>
+          <a href="https://facespinner.com/#faq">FAQ</a>
+          <a class="nav-store" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+        </nav>
+        <a class="header-cta" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer" aria-label="Download Spinner Wheel Names on the App Store">
+          <svg width="14" height="17" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+          <span>App Store</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </header>
+
+
+    <main id="main" class="guide-layout">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://facespinner.com/">Home</a></li>
+          <li><a href="https://facespinner.com/guides/">Guides</a></li>
+          <li aria-current="page">Pick a person from a photo</li>
+        </ol>
+      </nav>
+
+      <article class="guide-article">
+        <header class="guide-header">
+          <p class="guide-tag">Face Roulette</p>
+          <h1>How to pick a random person from a group photo</h1>
+          <p class="guide-meta">
+            Updated <time datetime="2026-10-21">October 21, 2026</time>, 3 min read
+          </p>
+          <div class="quick-answer">
+            <p class="quick-answer-label">Quick answer</p>
+            <p>Use Face Roulette in Spinner Wheel Names: take a photo of the group, the app cuts out each face as an entry, then tap Spin and one face is highlighted as the pick. It is the fastest random person picker when everyone is in the same room, because nobody has to type or spell names.</p>
+          </div>
+        </header>
+
+        <div class="guide-body">
+          
+          <p>Typing ten names into a wheel takes longer than the decision itself. When the people are standing in front of you, a photo already contains everything the picker needs: one face per person.</p>
+          
+          <p>Face Roulette turns that photo into a picker made of faces. It is the feature facespinner.com is named after, and it is especially good for parties, classrooms and team meetings.</p>
+          
+
+          
+          <figure class="guide-figure">
+            <img src="/img/screenshots/1.webp" alt="Face Roulette in Spinner Wheel Names with a group photo and the selected face highlighted" width="460" height="995" loading="lazy" decoding="async" />
+            <figcaption>Face Roulette: every face in the photo is an entry; one is highlighted.</figcaption>
+          </figure>
+          
+          
+
+          
+          <section class="guide-section" id="why-picking-from-faces-works-better-than-names">
+            <h2>Why picking from faces works better than names</h2>
+            
+            <p>People recognise themselves instantly, so the result needs no explanation. There are no typos or nicknames to argue about, and nobody who was in the photo can be "forgotten" off the list. It is also more fun: the moment the highlight stops on a face gets a reaction a name never does.</p>
+            
+            
+            
+            
+          </section>
+          
+          <section class="guide-section" id="getting-a-good-photo-for-face-roulette">
+            <h2>Getting a good photo for Face Roulette</h2>
+            
+            
+            
+            
+            <ul>
+              <li>Make sure every face is visible and roughly facing the camera.</li><li>Use decent light; very dark or backlit photos make faces harder to find.</li><li>Fit everyone in one frame. For a large group, step back or ask people to stand in rows.</li><li>Check that every person appears as a face before you spin.</li>
+            </ul>
+            
+            
+            
+            
+          </section>
+          
+          <section class="guide-section" id="where-people-use-it">
+            <h2>Where people use it</h2>
+            
+            
+            
+            
+            <ul>
+              <li>Parties: who takes the next dare, who picks the music.</li><li>Classrooms: which student answers, presents or goes first.</li><li>Work: who runs the stand-up, takes notes or presents a demo.</li><li>Family: who washes up or chooses the movie.</li>
+            </ul>
+            
+            
+            
+            
+          </section>
+          
+
+          
+          <section class="guide-section guide-steps" id="steps">
+            <h2>Step by step: Face Roulette</h2>
+            <p>Everyone needs to be in the photo.</p>
+            <ol class="steps steps-vertical">
+              
+              <li id="step-1">
+                <span class="step-n">1</span>
+                <div>
+                  <h3>Open Face Roulette</h3>
+                  <p>Install Spinner Wheel Names from the App Store and choose Face Roulette.</p>
+                </div>
+              </li>
+              
+              <li id="step-2">
+                <span class="step-n">2</span>
+                <div>
+                  <h3>Take the group photo</h3>
+                  <p>Frame everyone so each face is clearly visible, and take the photo.</p>
+                </div>
+              </li>
+              
+              <li id="step-3">
+                <span class="step-n">3</span>
+                <div>
+                  <h3>Check the faces</h3>
+                  <p>Each face from the photo appears as an entry. Make sure nobody is missing.</p>
+                </div>
+              </li>
+              
+              <li id="step-4">
+                <span class="step-n">4</span>
+                <div>
+                  <h3>Spin</h3>
+                  <p>Tap Spin. One face is highlighted: that person is picked.</p>
+                </div>
+              </li>
+              
+            </ol>
+            <div class="inline-cta">
+              <img src="/img/app-icon.webp" alt="" width="64" height="64" loading="lazy" decoding="async" />
+              <div class="inline-cta-copy">
+                <p class="inline-cta-title">Do it in Spinner Wheel Names</p>
+                <p>Free on the App Store. Pick a tool, add the players, spin.</p>
+              </div>
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+            </div>
+          </section>
+          
+
+          
+          <section class="guide-section">
+            <h2>Tips</h2>
+            <ul class="tips">
+              <li>Taking the photo in front of everyone shows the draw is fair.</li><li>If someone is missing from the faces, retake the photo with better light or a clearer angle.</li><li>For remote groups, use the Custom spinner with typed names instead.</li>
+            </ul>
+          </section>
+          
+
+          
+          <section class="guide-section guide-faq">
+            <h2>Questions people also ask</h2>
+            <div class="faq-list faq-list-single">
+              
+              <article class="faq-item">
+                <h3 class="faq-q">Do I need to type names for Face Roulette?</h3>
+                <p class="faq-a">No. The faces in the photo are the entries, which is the whole point of the feature.</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">What if a face is not detected?</h3>
+                <p class="faq-a">Retake the photo with everyone facing the camera in better light, or use the Custom spinner with typed names.</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">Does Face Roulette identify people?</h3>
+                <p class="faq-a">No. It only finds where the faces are in your photo so it can use them as entries; it does not recognise who anyone is.</p>
+              </article>
+              
+            </div>
+          </section>
+          
+
+          <p class="guide-disclaimer">Spinner Wheel Names is a random picker for fun and everyday decisions. It is not meant for regulated lotteries or gambling.</p>
+        </div>
+      </article>
+
+      <aside class="guide-aside">
+        <div class="app-card">
+          <img src="/img/app-icon.webp" alt="Spinner Wheel Names app icon" width="80" height="80" loading="lazy" decoding="async" />
+          <p class="app-card-name">Spinner Wheel Names</p>
+          <p class="app-card-sub">Pick People & Options Fair. Entertainment app for iPhone.</p>
+          
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+          <p class="app-card-note">Free, optional in-app purchases</p>
+          <img class="app-card-qr" src="/img/app-store-qr.png" alt="QR code linking to Spinner Wheel Names on the App Store" width="96" height="96" loading="lazy" decoding="async" />
+        </div>
+        
+        <nav class="related" aria-label="Related guides">
+          <p class="related-title">Related guides</p>
+          <ul>
+            
+            <li><a href="https://facespinner.com/guides/random-name-picker-wheel/"><span class="related-tag">Name picker</span>Random name picker wheel</a></li>
+            
+            <li><a href="https://facespinner.com/guides/random-student-picker-for-the-classroom/"><span class="related-tag">Classroom</span>Random student picker</a></li>
+            
+            <li><a href="https://facespinner.com/guides/finger-chooser-who-goes-first/"><span class="related-tag">Finger Roulette</span>Finger chooser: who goes first</a></li>
+            
+          </ul>
+          <a class="pill-link" href="https://facespinner.com/guides/">All guides</a>
+        </nav>
+        
+      </aside>
+    </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a class="footer-logo" href="https://facespinner.com/">
+              <img src="/img/logo.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <span>Spinner Wheel Names</span>
+            </a>
+            <p class="footer-tagline">A fair random picker for iPhone: Face Roulette, custom wheels, finger chooser, coin flip and random numbers.</p>
+            <a class="footer-store" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer" aria-label="Download Spinner Wheel Names on the App Store">
+              <svg width="15" height="18" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+              <span>Download on the App Store</span>
+            </a>
+          </div>
+
+          <nav class="footer-col" aria-label="App">
+            <p class="footer-col-title">App</p>
+            <ul>
+              <li><a href="https://facespinner.com/#screenshots">Screenshots</a></li>
+              <li><a href="https://facespinner.com/#how-it-works">How it works</a></li>
+              <li><a href="https://facespinner.com/#faq">FAQ</a></li>
+              <li><a href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer">App Store listing</a></li>
+            </ul>
+          </nav>
+
+          
+          <nav class="footer-col footer-col-guides" aria-label="Popular guides">
+            <p class="footer-col-title">Popular guides</p>
+            <ul>
+              
+              <li><a href="https://facespinner.com/guides/spin-the-wheel-app-for-iphone/">Spin the wheel on iPhone</a></li>
+              
+              <li><a href="https://facespinner.com/guides/random-name-picker-wheel/">Random name picker wheel</a></li>
+              
+              <li><a href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/">Pick a person from a photo</a></li>
+              
+              <li><a href="https://facespinner.com/guides/finger-chooser-who-goes-first/">Finger chooser: who goes first</a></li>
+              
+              <li><a href="https://facespinner.com/guides/random-student-picker-for-the-classroom/">Random student picker</a></li>
+              
+              <li><a href="https://facespinner.com/guides/pick-a-giveaway-winner-on-iphone/">Pick a giveaway winner</a></li>
+              
+              <li><a class="footer-all" href="https://facespinner.com/guides/">All guides</a></li>
+            </ul>
+          </nav>
+          
+
+          <nav class="footer-col" aria-label="Legal">
+            <p class="footer-col-title">Legal</p>
+            <ul>
+              <li><a href="/privacy.html">Privacy Policy</a></li>
+              <li><a href="/terms.html">Terms of Use</a></li>
+              <li><a href="https://apps.apple.com/developer/id1239180595" target="_blank" rel="noopener noreferrer">More apps by c-basso</a></li>
+            </ul>
+          </nav>
+
+          
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 c-basso, makers of Spinner Wheel Names</p>
+          <p>Updated <time datetime="2026-10-21">October 21, 2026</time></p>
+        </div>
+      </footer>
+
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Article","headline":"How to pick a random person from a group photo","description":"Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step.","image":["https://facespinner.com/img/screenshots/1.webp"],"author":{"@type":"Organization","name":"c-basso","url":"https://facespinner.com/","logo":{"@type":"ImageObject","url":"https://facespinner.com/img/logo.webp"}},"publisher":{"@type":"Organization","name":"c-basso","url":"https://facespinner.com/","logo":{"@type":"ImageObject","url":"https://facespinner.com/img/logo.webp"}},"datePublished":"2026-10-21","dateModified":"2026-10-21","mainEntityOfPage":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/","inLanguage":"en","about":{"@type":"MobileApplication","name":"Spinner Wheel Names","url":"https://facespinner.com/","operatingSystem":"iOS"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"HowTo","name":"Step by step: Face Roulette","description":"Everyone needs to be in the photo.","image":"https://facespinner.com/img/screenshots/1.webp","totalTime":"PT1M","inLanguage":"en","tool":[{"@type":"HowToTool","name":"Spinner Wheel Names"}],"step":[{"@type":"HowToStep","position":1,"name":"Open Face Roulette","text":"Install Spinner Wheel Names from the App Store and choose Face Roulette.","url":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/#step-1"},{"@type":"HowToStep","position":2,"name":"Take the group photo","text":"Frame everyone so each face is clearly visible, and take the photo.","url":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/#step-2"},{"@type":"HowToStep","position":3,"name":"Check the faces","text":"Each face from the photo appears as an entry. Make sure nobody is missing.","url":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/#step-3"},{"@type":"HowToStep","position":4,"name":"Spin","text":"Tap Spin. One face is highlighted: that person is picked.","url":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/#step-4"}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I need to type names for Face Roulette?","acceptedAnswer":{"@type":"Answer","text":"No. The faces in the photo are the entries, which is the whole point of the feature."}},{"@type":"Question","name":"What if a face is not detected?","acceptedAnswer":{"@type":"Answer","text":"Retake the photo with everyone facing the camera in better light, or use the Custom spinner with typed names."}},{"@type":"Question","name":"Does Face Roulette identify people?","acceptedAnswer":{"@type":"Answer","text":"No. It only finds where the faces are in your photo so it can use them as entries; it does not recognise who anyone is."}}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebPage","name":"Pick a Random Person From a Group Photo (Face Roulette)","url":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/","description":"Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step.","dateModified":"2026-10-21","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Spinner Wheel Names","url":"https://facespinner.com/"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facespinner.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://facespinner.com/guides/"},{"@type":"ListItem","position":3,"name":"How to pick a random person from a group photo","item":"https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/"}]}
+    </script>
+
+    <script src="/site.js?v=1792595276907" defer></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+  (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+  })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105103240', 'ym');
+
+  ym(105103240, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/105103240" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+  </body>
+</html>

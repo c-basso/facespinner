@@ -1,0 +1,93 @@
+{
+  "priority": 8,
+  "keyword": "flip a coin",
+  "keywords": "flip a coin, heads or tails, coin flip app, yes or no, coin toss, virtual coin flip, yes or no generator",
+  "title": "Flip a Coin on iPhone: Heads or Tails for Yes or No",
+  "description": "No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed.",
+  "h1": "Flip a coin on iPhone: heads or tails, yes or no",
+  "eyebrow": "Coin flip",
+  "card_title": "Flip a coin: heads or tails",
+  "card_summary": "A 50/50 coin toss for any yes-or-no decision, with heads/tails stats.",
+  "quick_answer": "Open the coin flip (Yes or No) tool in Spinner Wheel Names and tap Flip Coin. The coin lands on Heads or Tails with equal 50/50 odds, and the app keeps a running count of heads and tails. Decide before you flip which side means yes.",
+  "intro": [
+    "Heads or tails is the classic way to settle a two-way choice, but few people carry coins any more. A virtual coin flip gives the same 50/50 answer on your phone, and everyone can watch the result.",
+    "It is also a surprisingly good decision trick: if you feel disappointed by the answer, you have just found out what you actually wanted."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/4.webp",
+    "alt": "Coin flip in Spinner Wheel Names showing Heads, the Flip Coin button and heads/tails statistics",
+    "caption": "Flip a coin: Heads or Tails, with a running count."
+  },
+  "sections": [
+    {
+      "heading": "Good questions for a coin flip",
+      "paragraphs": [],
+      "list": [
+        "Should we order in tonight?",
+        "Who kicks off: team A or team B?",
+        "Do I go to the gym today?",
+        "Which of two movies do we watch?"
+      ]
+    },
+    {
+      "heading": "Is a virtual coin flip fair?",
+      "paragraphs": [
+        "Yes: heads and tails have the same chance on every flip, and previous flips do not change the next one. The statistics panel shows how many heads and tails you have thrown, which is handy for best-of-three games."
+      ]
+    },
+    {
+      "heading": "More than two options?",
+      "paragraphs": [
+        "When the choice is pizza, sushi or tacos, a coin is not enough. Put the options on a custom wheel instead, as in the food wheel guide."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: flip a coin",
+    "intro": "Ten seconds, start to finish.",
+    "total_time": "PT10S",
+    "items": [
+      {
+        "name": "Open the coin flip",
+        "text": "In Spinner Wheel Names, choose the Yes or No coin flip."
+      },
+      {
+        "name": "Call it",
+        "text": "Say out loud which side means yes (or who takes heads)."
+      },
+      {
+        "name": "Tap Flip Coin",
+        "text": "The coin lands on Heads or Tails. The statistics below keep count of every flip."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Agree before the flip that the answer is final.",
+      "Best of three? Use the heads/tails count and tap Reset before a new game.",
+      "Use a coin flip for small decisions, not important ones."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is a phone coin flip 50/50?",
+      "answer": "Yes. Heads and tails have equal chances on every flip, just like a fair coin."
+    },
+    {
+      "question": "How do I use heads or tails for a yes or no question?",
+      "answer": "Decide before flipping that heads means yes and tails means no, then tap Flip Coin."
+    },
+    {
+      "question": "Is there a free coin flip app?",
+      "answer": "Spinner Wheel Names is a free download and includes a coin flip alongside a spinning wheel, Face Roulette, Finger Roulette and a random number generator."
+    }
+  ],
+  "related": [
+    "what-should-i-eat-wheel",
+    "finger-chooser-who-goes-first",
+    "spin-the-wheel-app-for-iphone"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

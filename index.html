@@ -1,607 +1,775 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spin The Wheel - Face Roulette | Ultimate Decision-Making App</title>
-    <meta name="description" content="The ultimate decision-making app with Face Roulette, Custom Color Roulette, Finger Roulette, Coin Flip, and Random Number Generator. Perfect for parties and group events!">
-    <meta name="keywords" content="spin the wheel, face roulette, decision making, party games, random picker, group activities">
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Spinner Wheel Names – Random Name Picker & Face Roulette</title>
+    <meta
+      name="description"
+      content="Spin the wheel to pick a random name, person or option. Snap a group photo and Face Roulette spins the faces, no typing needed. Free random picker for iPhone."
+    />
+    <!-- App Store Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6747451527" />
+    <!-- Core SEO -->
+    <meta name="keywords" content="spin the wheel, random name picker, name picker wheel, wheel of names, random picker wheel, face roulette, finger roulette, yes or no wheel, random number generator, decision maker app" />
+    <meta name="author" content="c-basso" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <link rel="canonical" href="https://facespinner.com/" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM / AI summary of this site"
+    />
+
+    <!-- Alternate Language Links -->
     
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://facespinner.com/">
-    <meta property="og:title" content="Spin The Wheel - Face Roulette">
-    <meta property="og:description" content="The ultimate decision-making app for parties and group events">
-    <meta property="og:image" content="https://facespinner.com/og-image.jpg">
+    <link rel="alternate" hreflang="en" href="https://facespinner.com/" />
+    
+    <link rel="alternate" hreflang="x-default" href="https://facespinner.com/" />
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://facespinner.com/">
-    <meta property="twitter:title" content="Spin The Wheel - Face Roulette">
-    <meta property="twitter:description" content="The ultimate decision-making app for parties and group events">
-    <meta property="twitter:image" content="https://facespinner.com/og-image.jpg">
+    <!-- PWA & Theming -->
+    <meta name="theme-color" content="#ff2e7e" />
+    <meta name="msapplication-TileColor" content="#ff2e7e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <!-- Open Graph -->
+    <meta property="og:title" content="Spinner Wheel Names – Spin the Wheel & Face Roulette" />
+    <meta property="og:description" content="Pick a random person or option fairly on iPhone: Face Roulette from a group photo, custom name wheels, Finger Roulette, a coin flip and random numbers." />
+    <meta property="og:image" content="https://facespinner.com/site_preview.png" />
+    <meta property="og:image:alt" content="Spinner Wheel Names on iPhone: Face Roulette picking one person from a group photo" />
+    <meta property="og:image:width" content="1026" />
+    <meta property="og:image:height" content="539" />
+    <meta property="og:logo" content="https://facespinner.com/img/logo.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://facespinner.com/" />
+    <meta property="og:site_name" content="Spinner Wheel Names" />
+    <meta property="og:locale" content="en_US" />
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            overflow-x: hidden;
-        }
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://facespinner.com/" />
+    <meta name="twitter:title" content="Spinner Wheel Names – Spin the Wheel & Face Roulette" />
+    <meta name="twitter:description" content="Pick a random person or option fairly on iPhone: Face Roulette from a group photo, custom name wheels, Finger Roulette, a coin flip and random numbers." />
+    <meta name="twitter:image" content="https://facespinner.com/site_preview.png" />
+    <meta name="twitter:image:width" content="1026" />
+    <meta name="twitter:image:height" content="539" />
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
+    <link rel="preconnect" href="https://apps.apple.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://mc.yandex.ru" />
+    <link rel="dns-prefetch" href="https://apps.apple.com" />
+    <link rel="dns-prefetch" href="https://mc.yandex.ru" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/img/favicon.svg" color="#ff2e7e" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png" />
+    <!-- Application Name -->
+    <meta name="application-name" content="Spinner Wheel Names – Pick People & Options Fair" />
 
-        /* Header */
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 1rem 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            backdrop-filter: blur(10px);
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 1.5rem;
-            font-weight: bold;
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-        }
-
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            transition: opacity 0.3s;
-        }
-
-        .nav-links a:hover {
-            opacity: 0.8;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 120px 0 80px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
-            opacity: 0.3;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-        }
-
-        .hero h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-            font-weight: 800;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-
-        .hero .subtitle {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
-            opacity: 0.9;
-        }
-
-        .hero .description {
-            font-size: 1.2rem;
-            margin-bottom: 3rem;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-            opacity: 0.8;
-        }
-
-        .cta-button {
-            display: inline-block;
-            background: #ff6b6b;
-            color: white;
-            padding: 15px 30px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-size: 1.2rem;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
-        }
-
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.4);
-        }
-
-        /* Features Section */
-        .features {
-            padding: 80px 0;
-            background: #f8f9fa;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: #333;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .feature-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            text-align: center;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
-        }
-
-        .feature-icon {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1rem;
-            font-size: 2rem;
-            color: white;
-        }
-
-        .feature-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: #333;
-        }
-
-        .feature-card p {
-            color: #666;
-            line-height: 1.6;
-        }
-
-        /* Benefits Section */
-        .benefits {
-            padding: 80px 0;
-            background: white;
-        }
-
-        .benefits-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .benefit-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding: 1rem;
-        }
-
-        .benefit-icon {
-            width: 50px;
-            height: 50px;
-            background: #ff6b6b;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.2rem;
-            flex-shrink: 0;
-        }
-
-        /* App Store Section */
-        .app-store {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 80px 0;
-            text-align: center;
-        }
-
-        .app-store h2 {
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .app-store p {
-            font-size: 1.2rem;
-            margin-bottom: 3rem;
-            opacity: 0.9;
-        }
-
-        .download-button {
-            display: inline-block;
-            background: #000;
-            color: white;
-            padding: 15px 30px;
-            border-radius: 10px;
-            text-decoration: none;
-            font-size: 1.2rem;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            margin: 0 10px;
-        }
-
-        .download-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-
-        /* Footer */
-        footer {
-            background: #333;
-            color: white;
-            padding: 40px 0;
-            text-align: center;
-        }
-
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .footer-links a {
-            color: white;
-            text-decoration: none;
-            opacity: 0.8;
-            transition: opacity 0.3s;
-        }
-
-        .footer-links a:hover {
-            opacity: 1;
-        }
-
-        /* Animations */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .animate {
-            animation: fadeInUp 0.6s ease-out;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero .subtitle {
-                font-size: 1.2rem;
-            }
-
-            .nav-links {
-                display: none;
-            }
-
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .benefits-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-content {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        /* Wheel Animation */
-        .wheel-container {
-            position: relative;
-            width: 200px;
-            height: 200px;
-            margin: 2rem auto;
-        }
-
-        .wheel {
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            background: conic-gradient(
-                #ff6b6b 0deg 60deg,
-                #4ecdc4 60deg 120deg,
-                #45b7d1 120deg 180deg,
-                #96ceb4 180deg 240deg,
-                #feca57 240deg 300deg,
-                #ff9ff3 300deg 360deg
-            );
-            animation: spin 3s ease-in-out infinite;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-        }
-
-        @keyframes spin {
-            0%, 100% { transform: rotate(0deg); }
-            50% { transform: rotate(180deg); }
-        }
-
-        .wheel-pointer {
-            position: absolute;
-            top: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 0;
-            height: 0;
-            border-left: 15px solid transparent;
-            border-right: 15px solid transparent;
-            border-top: 30px solid #333;
-        }
-    </style>
-</head>
-<body>
-    <!-- Header -->
-    <header>
-        <nav class="container">
-            <div class="logo">🎯 FaceSpinner</div>
-            <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#benefits">Benefits</a></li>
-                <li><a href="#download">Download</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="animate">Spin The Wheel</h1>
-                <h2 class="subtitle animate">Face Roulette</h2>
-                <p class="description animate">The Ultimate Decision-Making App for Parties & Group Events</p>
-                
-                <div class="wheel-container animate">
-                    <div class="wheel"></div>
-                    <div class="wheel-pointer"></div>
-                </div>
-                
-                <a href="#download" class="cta-button animate">Download Now - FREE</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <div class="container">
-            <h2 class="section-title">5 Powerful Tools in One App</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">📸</div>
-                    <h3>Face Roulette</h3>
-                    <p>Snap a group photo and automatically detect all faces. No typing required - just spin to pick a winner instantly!</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🎨</div>
-                    <h3>Custom Color Roulette</h3>
-                    <p>Create custom lists with names, dares, foods, or games. Assign colors and spin to decide - perfect for any choice!</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">👆</div>
-                    <h3>Finger Roulette</h3>
-                    <p>Everyone places a finger on screen and we randomly select one. Quick, fair, and perfect for spontaneous decisions!</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🪙</div>
-                    <h3>Coin Flip</h3>
-                    <p>Need a quick yes or no? Use our virtual coin toss for instant decisions without needing a real coin.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🎲</div>
-                    <h3>Random Number Generator</h3>
-                    <p>Set any range and generate random numbers in seconds. Great for giveaways, draws, or guessing games!</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>All-in-One Solution</h3>
-                    <p>Five powerful decision-making tools combined in one beautiful, user-friendly app. Perfect for any gathering!</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Benefits Section -->
-    <section id="benefits" class="benefits">
-        <div class="container">
-            <h2 class="section-title">Why Users Love FaceSpinner</h2>
-            <div class="benefits-grid">
-                <div class="benefit-item">
-                    <div class="benefit-icon">⏱️</div>
-                    <div>
-                        <h4>Saves Time</h4>
-                        <p>Instant face and finger detection for hassle-free decisions</p>
-                    </div>
-                </div>
-                
-                <div class="benefit-item">
-                    <div class="benefit-icon">⚖️</div>
-                    <div>
-                        <h4>Fair & Fun</h4>
-                        <p>Ensures unbiased results, keeping everyone happy</p>
-                    </div>
-                </div>
-                
-                <div class="benefit-item">
-                    <div class="benefit-icon">🎯</div>
-                    <div>
-                        <h4>User-Friendly</h4>
-                        <p>Simple, visual interface that's easy to navigate</p>
-                    </div>
-                </div>
-                
-                <div class="benefit-item">
-                    <div class="benefit-icon">👥</div>
-                    <div>
-                        <h4>Perfect for Groups</h4>
-                        <p>Enhances parties, social events, and team activities</p>
-                    </div>
-                </div>
-                
-                <div class="benefit-item">
-                    <div class="benefit-icon">🚀</div>
-                    <div>
-                        <h4>All-in-One Tool</h4>
-                        <p>Multiple decision-making features in one app</p>
-                    </div>
-                </div>
-                
-                <div class="benefit-item">
-                    <div class="benefit-icon">📱</div>
-                    <div>
-                        <h4>Mobile Optimized</h4>
-                        <p>Seamless use on the go with your iPhone</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- App Store Section -->
-    <section id="download" class="app-store">
-        <div class="container">
-            <h2>Ready to Make Decisions Fun?</h2>
-            <p>Download Spin The Wheel - Face Roulette now and transform your group interactions!</p>
-            <a href="https://apps.apple.com/us/app/spin-the-wheel-face-roulette/id6747451527" class="download-button" target="_blank" rel="noopener">
-                📱 Download on App Store
-            </a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div>
-                    <p>&copy; 2025 Vladimir Ivakhnenko. All rights reserved.</p>
-                </div>
-                <ul class="footer-links">
-                    <li><a href="https://c-basso.github.io/privacy/terms.html" target="_blank" rel="noopener">Terms of Use</a></li>
-                    <li><a href="https://c-basso.github.io/privacy/privacy.html" target="_blank" rel="noopener">Privacy Policy</a></li>
-                </ul>
-            </div>
-        </div>
-    </footer>
-
+    <link
+      rel="stylesheet"
+      href="/style.css?v=1792595276907"
+    />
+    <script>document.documentElement.classList.add('js');</script>
+    <!-- dev-links: on localhost / LAN dev servers, point absolute site links at the local copy (no effect in production) -->
     <script>
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Intersection Observer for animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('animate');
-                }
-            });
-        }, observerOptions);
-
-        // Observe all feature cards and benefit items
-        document.querySelectorAll('.feature-card, .benefit-item').forEach(el => {
-            observer.observe(el);
-        });
-
-        // Add animation delay to feature cards
-        document.querySelectorAll('.feature-card').forEach((card, index) => {
-            card.style.animationDelay = `${index * 0.1}s`;
-        });
+      (function () {
+        var h = location.hostname;
+        var isDev = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '0.0.0.0' ||
+          /\.(local|localhost|test)$/.test(h) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(h);
+        if (!isDev) return;
+        var SITE = 'https://facespinner.com';
+        var sel = 'a[href^="' + SITE + '"]';
+        function fix(root) {
+          root.querySelectorAll(sel).forEach(function (a) {
+            a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+          });
+        }
+        document.addEventListener('DOMContentLoaded', function () { fix(document); });
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest(sel);
+          if (a) a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+        }, true);
+      })();
     </script>
 
-    <!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105103240', 'ym');
+  </head>
+  <body class="page-home">
+      <header class="site-header">
+        <a class="brand" href="https://facespinner.com/">
+          <img class="brand-icon" src="/img/logo.webp" alt="" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-name">Spinner Wheel Names</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="https://facespinner.com/#screenshots">Screenshots</a>
+          <a href="https://facespinner.com/#how-it-works">How it works</a>
+          <a href="https://facespinner.com/guides/">Guides</a>
+          <a href="https://facespinner.com/#faq">FAQ</a>
+          <a class="nav-store" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+        </nav>
+        <a class="header-cta" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer" aria-label="Download Spinner Wheel Names on the App Store">
+          <svg width="14" height="17" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+          <span>App Store</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </header>
 
-    ym(105103240, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+
+    <main id="main">
+      <!-- HERO: the wheel is the page's one loud moment -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="hero-kicker">
+              <span class="hero-dots" aria-hidden="true"><i class="dot-pink"></i><i class="dot-blue"></i><i class="dot-violet"></i><i class="dot-orange"></i><i class="dot-green"></i></span>
+              5 random pickers in one app
+            </p>
+            <h1 id="hero-heading">Spin the wheel. Pick anyone fairly.</h1>
+            <p class="hero-sub">Spinner Wheel Names is a random picker for iPhone. Snap a group photo and Face Roulette picks from every face in it, or type your own names, dares and chores and let the wheel decide. No arguments, no paper slips.</p>
+            <div class="hero-actions">
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+              <a class="hero-link" href="#how-it-works">See how it works</a>
+            </div>
+            <ul class="hero-proof" aria-label="App facts">
+              
+              <li><strong>5 tools</strong> in one decision app</li>
+              
+              <li><strong>0 typing</strong> with Face Roulette</li>
+              
+              <li><strong>Free</strong> download on the App Store</li>
+              
+              <li><strong>31</strong> app languages</li>
+              
+            </ul>
+            
+            <p class="hero-intent"><a href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/">How Face Roulette picks a person from a group photo</a></p>
+            
+          </div>
+
+          <div class="hero-wheel">
+            <div class="wheel-stage">
+              <div class="wheel-pointer" aria-hidden="true"></div>
+              <div class="spin-wheel" id="spinWheel" aria-hidden="true">
+                
+                <span class="spin-wheel-label" style="--i: 1">Alex</span>
+                
+                <span class="spin-wheel-label" style="--i: 2">Maya</span>
+                
+                <span class="spin-wheel-label" style="--i: 3">Sam</span>
+                
+                <span class="spin-wheel-label" style="--i: 4">Lena</span>
+                
+                <span class="spin-wheel-label" style="--i: 5">Omar</span>
+                
+                <span class="spin-wheel-label" style="--i: 6">Kim</span>
+                
+              </div>
+              <button type="button" class="wheel-hub" id="wheelSpin" aria-label="Spin the demo wheel">Spin</button>
+            </div>
+            <p class="wheel-ticket" aria-live="polite">
+              <span class="wheel-ticket-label">The wheel picked</span>
+              <span class="wheel-ticket-value" id="wheelResult">Tap Spin to pick a name</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUMMARY -->
+      <aside class="summary" aria-label="What this app is">
+        <p class="summary-lead">Summary: Spinner Wheel Names (formerly "Spin The Wheel – Face Roulette") is an iPhone app for picking a random person or option. It bundles five tools: Face Roulette, a custom spinner wheel, Finger Roulette, a Yes-or-No coin flip and a random number generator.</p>
+        <p>Published on the Apple App Store by Vladimir Ivakhnenko (c-basso) in the Entertainment and Productivity categories. It replaces names-in-a-hat draws and browser name-wheel sites with one app that can build the wheel straight from a group photo.</p>
+      </aside>
+
+      <!-- DOWNLOAD -->
+      <section class="block download" id="download" aria-labelledby="download-heading">
+        <div class="download-card">
+          <div class="download-main">
+            <img class="download-icon" src="/img/app-icon.webp" alt="Spinner Wheel Names app icon" width="120" height="120" loading="lazy" decoding="async" />
+            <h2 id="download-heading">Get Spinner Wheel Names on the App Store</h2>
+            <p class="download-sub">Pick People & Options Fair. Entertainment app for iPhone.</p>
+            <p class="download-price"><strong>Free</strong>, optional in-app purchases</p>
+            <div class="download-actions">
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+              <figure class="qr">
+                <img src="/img/app-store-qr.png" alt="QR code linking to Spinner Wheel Names on the App Store" width="96" height="96" loading="lazy" decoding="async" />
+                <figcaption>Scan with your iPhone camera</figcaption>
+              </figure>
+            </div>
+            <p class="download-req">Requires iOS 17.1 or later. 32.8 MB. English and 30 more languages. Rated 4+.</p>
+          </div>
+          <div class="download-facts">
+            <h3>At a glance</h3>
+            <dl class="facts">
+              
+              <div><dt>5 tools</dt><dd>Face Roulette, custom spinner, Finger Roulette, coin flip (Yes or No), random number generator.</dd></div>
+              
+              <div><dt>0 names to type</dt><dd>Face Roulette picks from the faces in a group photo.</dd></div>
+              
+              <div><dt>iOS 17.1+</dt><dd>iPhone; also available on Apple Vision (visionOS 1.0+). 32.8 MB download.</dd></div>
+              
+              <div><dt>31 languages</dt><dd>The app is localized into English and 30 more languages.</dd></div>
+              
+              <div><dt>Free</dt><dd>Free download with optional in-app purchases.</dd></div>
+              
+              <div><dt>Since 2025</dt><dd>On the App Store since July 2025, rated 4+.</dd></div>
+              
+            </dl>
+            <p class="download-note">One app for every "who goes first?": a group photo, your own wheel of names, a finger tap, a coin flip, or a random number.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREENSHOTS: one colored tile per tool, same colors as the App Store screenshots -->
+      <section class="block tools" id="screenshots" aria-labelledby="tools-heading">
+        <div class="block-head">
+          <h2 id="tools-heading">Five ways to pick, one app</h2>
+          <p>Each tool is built for a different moment: a group photo, your own list, fingers on the screen, a coin, or a number.</p>
+        </div>
+        <ol class="tool-strip" aria-label="App screenshots, scroll horizontally" tabindex="0">
+          
+          <li class="tool tool-pink">
+            <h3 class="tool-name">Face Roulette</h3>
+            <p class="tool-text">Snap a group photo. Every face becomes an entry, so nobody has to type names. Tap Spin and one face is highlighted as the pick.</p>
+            <img class="tool-shot" src="/img/screenshots/1.webp" alt="Face Roulette in Spinner Wheel Names: a group photo with one face highlighted as the random pick" width="460" height="995" loading="lazy" decoding="async" />
+          </li>
+          
+          <li class="tool tool-blue">
+            <h3 class="tool-name">Custom spinner</h3>
+            <p class="tool-text">Build a wheel of names, dares, chores, food, prizes or games. Give each option a color and spin to decide.</p>
+            <img class="tool-shot" src="/img/screenshots/2.webp" alt="Custom spin the wheel titled What to eat? with food options and Burger selected" width="460" height="995" loading="lazy" decoding="async" />
+          </li>
+          
+          <li class="tool tool-violet">
+            <h3 class="tool-name">Finger Roulette</h3>
+            <p class="tool-text">Everyone puts a finger on the screen and the app chooses one. The fastest way to decide who goes first or who pays.</p>
+            <img class="tool-shot" src="/img/screenshots/3.webp" alt="Finger picker with fingers on the iPhone screen and a Winner Selected message" width="460" height="995" loading="lazy" decoding="async" />
+          </li>
+          
+          <li class="tool tool-orange">
+            <h3 class="tool-name">Coin flip</h3>
+            <p class="tool-text">Need a yes or no? Flip a virtual coin for heads or tails. The app keeps count of every flip.</p>
+            <img class="tool-shot" src="/img/screenshots/4.webp" alt="Coin flip showing Heads, a Flip Coin button and heads and tails statistics" width="460" height="995" loading="lazy" decoding="async" />
+          </li>
+          
+          <li class="tool tool-green">
+            <h3 class="tool-name">Random numbers</h3>
+            <p class="tool-text">Set a range and draw a random number for giveaways, raffles, lotteries and guessing games.</p>
+            <img class="tool-shot" src="/img/screenshots/5.webp" alt="Random number generator with minimum 0, maximum 2000 and the generated number 41" width="460" height="995" loading="lazy" decoding="async" />
+          </li>
+          
+        </ol>
+      </section>
+
+      <!-- HOW IT WORKS: a real sequence, so it is numbered -->
+      <section class="block how" id="how-it-works" aria-labelledby="how-heading">
+        <div class="block-head">
+          <h2 id="how-heading">Three steps from argument to answer</h2>
+          <p>Spinner Wheel Names picks a random person or option for you. Pick a tool, add the people or options, spin, and everyone sees the result at the same time.</p>
+        </div>
+        <ol class="steps">
+          <li><span class="step-n">1</span><p>Pick a tool: Face Roulette, the custom spinner, Finger Roulette, the coin flip or the number generator.</p></li>
+          <li><span class="step-n">2</span><p>Add the players: snap a group photo, type your names and options, or have everyone put a finger on the screen.</p></li>
+          <li><span class="step-n">3</span><p>Spin. The wheel slows down and lands on one person or option for everyone to see.</p></li>
+        </ol>
+        <p class="steps-note">Works for parties, classrooms, team meetings, family chores, Secret Santa, giveaways and drinking games.</p>
+
+        <div class="how-grid">
+          <div class="audience">
+            <h3>Anyone who has to choose and doesn't want to be blamed.</h3>
+            <ul>
+              <li>Friends deciding who goes first, who drives or who pays.</li>
+              <li>Teachers calling on students or forming random teams.</li>
+              <li>Teams picking a meeting host, a reviewer or a raffle winner.</li>
+              <li>Families splitting chores and settling "what's for dinner".</li>
+            </ul>
+          </div>
+          <div class="compare">
+            <h3>Names in a hat vs a website wheel vs Spinner Wheel Names</h3>
+            <p>Three common ways to pick someone at random, and what each one takes.</p>
+            <div class="table-wrap">
+              <table class="scoreboard">
+                <thead>
+                  <tr>
+                    <th scope="col">Topic</th>
+                    <th scope="col">Names in a hat</th>
+                    <th scope="col">Name-wheel website</th>
+                    <th scope="col" class="col-app">Spinner Wheel Names</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  
+                  <tr>
+                    <th scope="row">Setting up 10 people</th>
+                    <td data-label="Names in a hat">Write, cut and fold 10 slips.</td>
+                    <td data-label="Name-wheel website">Type 10 names into a form.</td>
+                    <td class="col-app" data-label="Spinner Wheel Names">Take one group photo with Face Roulette.</td>
+                  </tr>
+                  
+                  <tr>
+                    <th scope="row">Picking among people in the room</th>
+                    <td data-label="Names in a hat">Pass the hat around.</td>
+                    <td data-label="Name-wheel website">Gather around a laptop screen.</td>
+                    <td class="col-app" data-label="Spinner Wheel Names">Finger Roulette: everyone touches the phone, one finger wins.</td>
+                  </tr>
+                  
+                  <tr>
+                    <th scope="row">Yes/no and number draws</th>
+                    <td data-label="Names in a hat">Find a coin or a die.</td>
+                    <td data-label="Name-wheel website">Open another website.</td>
+                    <td class="col-app" data-label="Spinner Wheel Names">Built in: coin flip and random number generator.</td>
+                  </tr>
+                  
+                  <tr>
+                    <th scope="row">Custom options (dares, chores, food)</th>
+                    <td data-label="Names in a hat">More slips.</td>
+                    <td data-label="Name-wheel website">Yes, in the browser.</td>
+                    <td class="col-app" data-label="Spinner Wheel Names">Yes, with a color for every option.</td>
+                  </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GUIDES -->
+      
+      <section class="block guides" id="guides" aria-labelledby="guides-heading">
+        <div class="block-head block-head-row">
+          <div>
+            <h2 id="guides-heading">Guides for every kind of random pick</h2>
+            <p>Step-by-step help for the moments people reach for a wheel: a list of names, a group photo, who goes first, a class, a giveaway, chores and dinner.</p>
+          </div>
+          <a class="pill-link" href="https://facespinner.com/guides/">See all guides</a>
+        </div>
+        <ul class="guide-list">
+          
+          <li>
+            <a href="https://facespinner.com/guides/spin-the-wheel-app-for-iphone/">
+              <span class="guide-tag">Spin the wheel</span>
+              <span class="guide-title">Spin the wheel on iPhone</span>
+              <span class="guide-summary">Build a custom wheel of names or options and spin it in seconds, no browser needed.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/random-name-picker-wheel/">
+              <span class="guide-tag">Name picker</span>
+              <span class="guide-title">Random name picker wheel</span>
+              <span class="guide-summary">Type the names once, spin as often as you like. Or skip typing with a group photo.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/">
+              <span class="guide-tag">Face Roulette</span>
+              <span class="guide-title">Pick a person from a photo</span>
+              <span class="guide-summary">One group photo, every face in the draw, one spin. No typing names.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/finger-chooser-who-goes-first/">
+              <span class="guide-tag">Finger Roulette</span>
+              <span class="guide-title">Finger chooser: who goes first</span>
+              <span class="guide-summary">Everyone touches the screen, one finger is picked. Faster than any wheel.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/random-student-picker-for-the-classroom/">
+              <span class="guide-tag">Classroom</span>
+              <span class="guide-title">Random student picker</span>
+              <span class="guide-summary">A visible, fair way to call on students, choose presenters and form groups.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/pick-a-giveaway-winner-on-iphone/">
+              <span class="guide-tag">Giveaways</span>
+              <span class="guide-title">Pick a giveaway winner</span>
+              <span class="guide-summary">A transparent draw for contests, raffles and social media giveaways.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/random-number-generator-1-to-100/">
+              <span class="guide-tag">Random numbers</span>
+              <span class="guide-title">Random number generator</span>
+              <span class="guide-summary">Set a minimum and maximum and draw a fair random number.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/flip-a-coin-heads-or-tails/">
+              <span class="guide-tag">Coin flip</span>
+              <span class="guide-title">Flip a coin: heads or tails</span>
+              <span class="guide-summary">A 50/50 coin toss for any yes-or-no decision, with heads/tails stats.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/truth-or-dare-spin-the-wheel/">
+              <span class="guide-tag">Party game</span>
+              <span class="guide-title">Truth or dare wheel</span>
+              <span class="guide-summary">Spin to pick the player, spin again for the dare.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/chore-wheel-app/">
+              <span class="guide-tag">Chores</span>
+              <span class="guide-title">Chore wheel</span>
+              <span class="guide-summary">A spin decides who washes up, takes out the trash or vacuums.</span>
+            </a>
+          </li>
+          
+          <li>
+            <a href="https://facespinner.com/guides/what-should-i-eat-wheel/">
+              <span class="guide-tag">Food wheel</span>
+              <span class="guide-title">What to eat wheel</span>
+              <span class="guide-summary">Your favourite dinners or restaurants on a wheel, one spin to decide.</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+
+      <!-- FAQ -->
+      <section class="block faq" id="faq" aria-labelledby="faq-heading">
+        <div class="block-head">
+          <h2 id="faq-heading">Frequently asked questions</h2>
+          <p>Short answers first. Each one links to a full step-by-step guide.</p>
+        </div>
+        <div class="faq-list">
+          
+          <article class="faq-item">
+            <h3 class="faq-q">Is there a free spin the wheel app for iPhone?</h3>
+            <p class="faq-a">Yes. Spinner Wheel Names is a free download with a custom spinner wheel: type your names or options, color each slice and tap Spin. Optional in-app purchases unlock extra features.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/spin-the-wheel-app-for-iphone/" title="Spin the wheel on iPhone: make a custom wheel in under a minute">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">How do I use a random name picker wheel?</h3>
+            <p class="faq-a">Open the Custom spinner, type one name per entry and tap Spin. Every name gets an equal slice; remove the winner and spin again if you need more than one name.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/random-name-picker-wheel/" title="Random name picker: spin a wheel of names on iPhone">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">How do I pick a random person without typing names?</h3>
+            <p class="faq-a">Use Face Roulette: take a group photo, every face becomes an entry, and one spin highlights the person picked. It is the fastest option when everyone is in the room.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/" title="How to pick a random person from a group photo">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">What is a finger chooser and how does it decide who goes first?</h3>
+            <p class="faq-a">Everyone puts a finger on the iPhone screen at the same time and Finger Roulette randomly selects one. It settles who goes first, pays or drives in seconds.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/finger-chooser-who-goes-first/" title="Finger chooser: decide who goes first by touching the screen">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">Can teachers use it as a random student picker?</h3>
+            <p class="faq-a">Yes. Put the class list on a wheel (or use a class photo where your school allows it), spin to call on a student, and remove each student once picked so everyone gets a turn.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/random-student-picker-for-the-classroom/" title="Random student picker: call on students fairly with a wheel">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">How do I pick a giveaway or contest winner fairly?</h3>
+            <p class="faq-a">Put the eligible entrants on a wheel, or number the entries and draw with the random number generator. Screen-record the draw so entrants can see it was random.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/pick-a-giveaway-winner-on-iphone/" title="How to pick a giveaway or contest winner at random">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">How do I pick a random number between 1 and 100?</h3>
+            <p class="faq-a">Open the random number generator, set the minimum to 1 and the maximum to 100, and generate. Any range works, from a 1–6 dice roll to raffle ticket numbers.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/random-number-generator-1-to-100/" title="Random number generator: pick a number in any range">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">Can I flip a coin for heads or tails, or yes or no?</h3>
+            <p class="faq-a">Yes. The coin flip lands on heads or tails with 50/50 odds and keeps a running count; decide which side means yes before you tap Flip Coin.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/flip-a-coin-heads-or-tails/" title="Flip a coin on iPhone: heads or tails, yes or no">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">How do I play truth or dare with a spinning wheel?</h3>
+            <p class="faq-a">Use Face Roulette to pick the player, then spin a custom wheel of dares (or just Truth and Dare) to pick the task.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/truth-or-dare-spin-the-wheel/" title="Spin the wheel party game: truth or dare with a wheel">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">How do I make a chore wheel?</h3>
+            <p class="faq-a">Add your chores to a custom wheel and let each person spin, or put names on the wheel and spin once per chore. Remove assigned chores so nobody gets one twice.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/chore-wheel-app/" title="Chore wheel: split household chores fairly with a spin">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">Can a wheel decide what to eat for dinner?</h3>
+            <p class="faq-a">Yes. Put the dishes or restaurants everyone is happy with on a custom food wheel and spin. Keep the wheel and reuse it every night.</p>
+            
+            <a class="faq-more" href="https://facespinner.com/guides/what-should-i-eat-wheel/" title="What should I eat? Let a food wheel decide">Read the full guide</a>
+            
+          </article>
+          
+          <article class="faq-item">
+            <h3 class="faq-q">Is Spinner Wheel Names free, and which devices does it run on?</h3>
+            <p class="faq-a">The download is free with optional in-app purchases. It requires iOS 17.1 or later on iPhone and also runs on Apple Vision (visionOS 1.0 or later); there is no Android version.</p>
+            
+            <a class="faq-more" href="https://apps.apple.com/app/id6747451527" title="Spinner Wheel Names on the App Store: price, devices and screenshots">Read the full guide</a>
+            
+          </article>
+          
+        </div>
+      </section>
+
+      <section class="final-cta" id="get-the-app" aria-labelledby="cta-heading">
+        <div class="final-cta-inner">
+          <div class="final-cta-copy">
+            <h2 id="cta-heading">Stop arguing. Spin the wheel.</h2>
+            <p class="final-cta-text">Snap a photo of the group or type a few names, and let the wheel pick in seconds.</p>
+            <div class="final-cta-actions">
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+              <figure class="final-cta-qr">
+                <img src="/img/app-store-qr.png" alt="QR code linking to Spinner Wheel Names on the App Store" width="72" height="72" loading="lazy" decoding="async" />
+                <figcaption>Scan with your iPhone camera</figcaption>
+              </figure>
+            </div>
+            <ul class="final-cta-facts">
+              
+              <li>Free download</li>
+              
+              <li>iOS 17.1 or later</li>
+              
+              <li>Also on Apple Vision</li>
+              
+            </ul>
+          </div>
+          <div class="final-cta-visual" aria-hidden="true">
+            <img class="cta-shot cta-shot-left" src="/img/screenshots/1.webp" alt="" width="460" height="995" loading="lazy" decoding="async" />
+            <img class="cta-shot cta-shot-right" src="/img/screenshots/3.webp" alt="" width="460" height="995" loading="lazy" decoding="async" />
+            <img class="cta-shot cta-shot-center" src="/img/screenshots/2.webp" alt="" width="460" height="995" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a class="footer-logo" href="https://facespinner.com/">
+              <img src="/img/logo.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <span>Spinner Wheel Names</span>
+            </a>
+            <p class="footer-tagline">A fair random picker for iPhone: Face Roulette, custom wheels, finger chooser, coin flip and random numbers.</p>
+            <a class="footer-store" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer" aria-label="Download Spinner Wheel Names on the App Store">
+              <svg width="15" height="18" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+              <span>Download on the App Store</span>
+            </a>
+          </div>
+
+          <nav class="footer-col" aria-label="App">
+            <p class="footer-col-title">App</p>
+            <ul>
+              <li><a href="https://facespinner.com/#screenshots">Screenshots</a></li>
+              <li><a href="https://facespinner.com/#how-it-works">How it works</a></li>
+              <li><a href="https://facespinner.com/#faq">FAQ</a></li>
+              <li><a href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer">App Store listing</a></li>
+            </ul>
+          </nav>
+
+          
+          <nav class="footer-col footer-col-guides" aria-label="Popular guides">
+            <p class="footer-col-title">Popular guides</p>
+            <ul>
+              
+              <li><a href="https://facespinner.com/guides/spin-the-wheel-app-for-iphone/">Spin the wheel on iPhone</a></li>
+              
+              <li><a href="https://facespinner.com/guides/random-name-picker-wheel/">Random name picker wheel</a></li>
+              
+              <li><a href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/">Pick a person from a photo</a></li>
+              
+              <li><a href="https://facespinner.com/guides/finger-chooser-who-goes-first/">Finger chooser: who goes first</a></li>
+              
+              <li><a href="https://facespinner.com/guides/random-student-picker-for-the-classroom/">Random student picker</a></li>
+              
+              <li><a href="https://facespinner.com/guides/pick-a-giveaway-winner-on-iphone/">Pick a giveaway winner</a></li>
+              
+              <li><a class="footer-all" href="https://facespinner.com/guides/">All guides</a></li>
+            </ul>
+          </nav>
+          
+
+          <nav class="footer-col" aria-label="Legal">
+            <p class="footer-col-title">Legal</p>
+            <ul>
+              <li><a href="/privacy.html">Privacy Policy</a></li>
+              <li><a href="/terms.html">Terms of Use</a></li>
+              <li><a href="https://apps.apple.com/developer/id1239180595" target="_blank" rel="noopener noreferrer">More apps by c-basso</a></li>
+            </ul>
+          </nav>
+
+          
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 c-basso, makers of Spinner Wheel Names</p>
+          <p>Updated <time datetime="2026-10-21">October 21, 2026</time></p>
+        </div>
+      </footer>
+
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"MobileApplication","name":"Spinner Wheel Names","alternateName":"Spin The Wheel - Face Roulette","operatingSystem":"iOS 17.1 or later","applicationCategory":"EntertainmentApplication","applicationSubCategory":"Random picker","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","category":"free","url":"https://apps.apple.com/app/id6747451527"},"author":{"@type":"Person","name":"Vladimir Ivakhnenko"},"inLanguage":["en","hr","cs","da","nl","fi","fr","de","el","he","hu","id","it","ja","ko","ms","nb","pl","pt","ro","ru","zh-Hans","zh-Hant","sk","es","sv","th","tr","uk","vi"],"featureList":["Face Roulette: pick a person from the faces in a group photo","Custom spinner wheel with your own names and options","Finger Roulette: pick one finger on the screen","Coin flip: Yes or No (heads or tails)","Random number generator with a custom range"],"description":"iPhone app for picking a random person or option: Face Roulette from a group photo, custom name wheels, Finger Roulette, a Yes-or-No coin flip and a random number generator.","url":"https://facespinner.com/","downloadUrl":"https://apps.apple.com/app/id6747451527","dateModified":"2026-10-21","image":"https://facespinner.com/img/logo.webp","screenshot":["https://facespinner.com/img/screenshots/1.webp","https://facespinner.com/img/screenshots/2.webp","https://facespinner.com/img/screenshots/3.webp","https://facespinner.com/img/screenshots/4.webp","https://facespinner.com/img/screenshots/5.webp"]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Organization","name":"c-basso","url":"https://facespinner.com/","logo":"https://facespinner.com/img/logo.webp","description":"Independent publisher (Vladimir Ivakhnenko) of Spinner Wheel Names and related iOS utilities.","sameAs":["https://x.com/c__basso","https://apps.apple.com/developer/id1239180595"]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebSite","name":"Spinner Wheel Names","url":"https://facespinner.com/","description":"Spin the wheel to pick a random name, person or option. Snap a group photo and Face Roulette spins the faces, no typing needed. Free random picker for iPhone.","inLanguage":"en"}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"HowTo","name":"How to pick a random person or option on iPhone with Spinner Wheel Names","description":"Choose a tool, add the people or options, and spin the wheel to pick one at random.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Spinner Wheel Names app for iPhone"}],"step":[{"@type":"HowToStep","name":"Pick a tool","text":"Open Spinner Wheel Names and choose Face Roulette, the custom spinner, Finger Roulette, the coin flip or the random number generator.","url":"https://apps.apple.com/app/id6747451527"},{"@type":"HowToStep","name":"Add the players","text":"Snap a group photo, type your names and options, or have everyone put a finger on the screen."},{"@type":"HowToStep","name":"Spin","text":"Tap Spin. The wheel lands on one person or option for everyone to see."}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a free spin the wheel app for iPhone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Spinner Wheel Names is a free download with a custom spinner wheel: type your names or options, color each slice and tap Spin. Optional in-app purchases unlock extra features."}},{"@type":"Question","name":"How do I use a random name picker wheel?","acceptedAnswer":{"@type":"Answer","text":"Open the Custom spinner, type one name per entry and tap Spin. Every name gets an equal slice; remove the winner and spin again if you need more than one name."}},{"@type":"Question","name":"How do I pick a random person without typing names?","acceptedAnswer":{"@type":"Answer","text":"Use Face Roulette: take a group photo, every face becomes an entry, and one spin highlights the person picked. It is the fastest option when everyone is in the room."}},{"@type":"Question","name":"What is a finger chooser and how does it decide who goes first?","acceptedAnswer":{"@type":"Answer","text":"Everyone puts a finger on the iPhone screen at the same time and Finger Roulette randomly selects one. It settles who goes first, pays or drives in seconds."}},{"@type":"Question","name":"Can teachers use it as a random student picker?","acceptedAnswer":{"@type":"Answer","text":"Yes. Put the class list on a wheel (or use a class photo where your school allows it), spin to call on a student, and remove each student once picked so everyone gets a turn."}},{"@type":"Question","name":"How do I pick a giveaway or contest winner fairly?","acceptedAnswer":{"@type":"Answer","text":"Put the eligible entrants on a wheel, or number the entries and draw with the random number generator. Screen-record the draw so entrants can see it was random."}},{"@type":"Question","name":"How do I pick a random number between 1 and 100?","acceptedAnswer":{"@type":"Answer","text":"Open the random number generator, set the minimum to 1 and the maximum to 100, and generate. Any range works, from a 1–6 dice roll to raffle ticket numbers."}},{"@type":"Question","name":"Can I flip a coin for heads or tails, or yes or no?","acceptedAnswer":{"@type":"Answer","text":"Yes. The coin flip lands on heads or tails with 50/50 odds and keeps a running count; decide which side means yes before you tap Flip Coin."}},{"@type":"Question","name":"How do I play truth or dare with a spinning wheel?","acceptedAnswer":{"@type":"Answer","text":"Use Face Roulette to pick the player, then spin a custom wheel of dares (or just Truth and Dare) to pick the task."}},{"@type":"Question","name":"How do I make a chore wheel?","acceptedAnswer":{"@type":"Answer","text":"Add your chores to a custom wheel and let each person spin, or put names on the wheel and spin once per chore. Remove assigned chores so nobody gets one twice."}},{"@type":"Question","name":"Can a wheel decide what to eat for dinner?","acceptedAnswer":{"@type":"Answer","text":"Yes. Put the dishes or restaurants everyone is happy with on a custom food wheel and spin. Keep the wheel and reuse it every night."}},{"@type":"Question","name":"Is Spinner Wheel Names free, and which devices does it run on?","acceptedAnswer":{"@type":"Answer","text":"The download is free with optional in-app purchases. It requires iOS 17.1 or later on iPhone and also runs on Apple Vision (visionOS 1.0 or later); there is no Android version."}}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebPage","name":"Spinner Wheel Names – Random Name Picker & Face Roulette","url":"https://facespinner.com/","description":"Spin the wheel to pick a random name, person or option. Snap a group photo and Face Roulette spins the faces, no typing needed. Free random picker for iPhone.","dateModified":"2026-10-21","inLanguage":"en"}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facespinner.com/"}]}
+    </script>
+
+    <script src="/site.js?v=1792595276907" defer></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+  (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+  })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105103240', 'ym');
+
+  ym(105103240, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/105103240" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
-</body>
+
+  </body>
 </html>

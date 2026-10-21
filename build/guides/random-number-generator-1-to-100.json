@@ -1,0 +1,113 @@
+{
+  "priority": 7,
+  "keyword": "random number generator",
+  "keywords": "random number generator, pick a random number between 1 and 100, random number picker, random number generator app, raffle number generator, number wheel, random number generator 1-10, random number generator no repeats, random number between 1 and 10",
+  "title": "Random Number Generator 1–100 (or Any Range) on iPhone",
+  "description": "Pick a random number between 1 and 100, or any range you set, on iPhone. For raffles, giveaways, games and classroom picks. Free app with four more pickers.",
+  "h1": "Random number generator: pick a number in any range",
+  "eyebrow": "Random numbers",
+  "card_title": "Random number generator",
+  "card_summary": "Set a minimum and maximum and draw a fair random number.",
+  "quick_answer": "Open the random number generator in Spinner Wheel Names, set the minimum (for example 1) and the maximum (for example 100), and generate. Every whole number in the range has the same chance. Use it for raffle tickets, giveaways with numbered entries, guessing games or picking a question.",
+  "intro": [
+    "Sometimes a wheel is the wrong tool: a raffle with 250 tickets would need 250 slices. A random number generator handles any range in one step and is just as fair.",
+    "Spinner Wheel Names includes one next to its wheels, so you do not need a separate app or a website."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/5.webp",
+    "alt": "Random number generator in Spinner Wheel Names showing a range and a drawn number",
+    "caption": "Set the range, draw a number."
+  },
+  "sections": [
+    {
+      "heading": "Common ranges",
+      "table": {
+        "head": [
+          "Use",
+          "Range"
+        ],
+        "rows": [
+          [
+            "Dice roll",
+            "1 – 6"
+          ],
+          [
+            "Guessing game or percentage",
+            "1 – 100"
+          ],
+          [
+            "Raffle with numbered tickets",
+            "1 – last ticket number"
+          ],
+          [
+            "Giveaway with numbered comments",
+            "1 – number of eligible entries"
+          ],
+          [
+            "Random page or question",
+            "first – last page"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "heading": "Random numbers for giveaways",
+      "paragraphs": [
+        "Number your entries in a list, draw a number from 1 to the total, and match it. This scales to hundreds of entries where a wheel would be unreadable. The giveaway guide has a full checklist."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: generate a random number",
+    "intro": "Takes a few seconds.",
+    "total_time": "PT15S",
+    "items": [
+      {
+        "name": "Open the number generator",
+        "text": "In Spinner Wheel Names, choose the random number generator."
+      },
+      {
+        "name": "Set the range",
+        "text": "Enter the lowest and highest number that can be drawn."
+      },
+      {
+        "name": "Generate",
+        "text": "Draw the number. Draw again for each additional pick."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Decide what happens on a repeat number before you start (redraw or keep).",
+      "For a dice game, set 1–6; for two dice, draw twice.",
+      "Screen-record draws that decide prizes."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I pick a random number between 1 and 100?",
+      "answer": "Set the minimum to 1 and the maximum to 100 in the random number generator and generate."
+    },
+    {
+      "question": "Can I use any range?",
+      "answer": "Yes. Set any minimum and maximum, for example 1–6 for a dice roll or 1–500 for raffle tickets."
+    },
+    {
+      "question": "Are the numbers really random?",
+      "answer": "Every whole number in the range has the same chance on each draw."
+    },
+    {
+      "question": "How do I draw random numbers with no repeats?",
+      "answer": "Write down each number as it is drawn and draw again whenever a number repeats, until you have as many unique numbers as you need."
+    }
+  ],
+  "related": [
+    "pick-a-giveaway-winner-on-iphone",
+    "flip-a-coin-heads-or-tails",
+    "random-student-picker-for-the-classroom"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

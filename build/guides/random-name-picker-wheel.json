@@ -1,0 +1,121 @@
+{
+  "priority": 2,
+  "keyword": "random name picker",
+  "keywords": "random name picker, name picker wheel, wheel of names app, random name generator from list, name spinner, pick a name out of a hat, random name picker no repeats, random name picker from list, random name picker for teams, random name picker for draft order",
+  "title": "Random Name Picker Wheel for iPhone (Wheel of Names App)",
+  "description": "Pick a random name fairly: type the names, spin the wheel, done. Or snap a group photo and let Face Roulette spin the faces. Free name picker app for iPhone.",
+  "h1": "Random name picker: spin a wheel of names on iPhone",
+  "eyebrow": "Name picker",
+  "card_title": "Random name picker wheel",
+  "card_summary": "Type the names once, spin as often as you like. Or skip typing with a group photo.",
+  "quick_answer": "Open Spinner Wheel Names, choose the Custom spinner, type the names and tap Spin: the wheel lands on one name at random, with every name on an equal slice. If the people are in the room with you, use Face Roulette instead: take one group photo and the faces become the wheel, so you do not type anything.",
+  "intro": [
+    "A random name picker replaces the old \"names in a hat\": it is faster, everyone sees the result, and you can draw again instantly. People use it to choose a winner, a volunteer, a presenter, a player or a gift order.",
+    "On iPhone you have two ways to build the list: type the names, or take a photo of the group. This guide covers both."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Wheel of names in Spinner Wheel Names with a name under the pointer",
+    "caption": "Type the names once, then spin as many times as you need."
+  },
+  "sections": [
+    {
+      "heading": "Typed names or a group photo?",
+      "paragraphs": [
+        "Type the names when the people are not in the room (an online contest, a remote team, a class list). Use Face Roulette when everyone is present: one photo is the whole list and nobody argues about a misspelled name."
+      ],
+      "table": {
+        "head": [
+          "Situation",
+          "Best picker"
+        ],
+        "rows": [
+          [
+            "Online followers or a remote team",
+            "Custom spinner with typed names"
+          ],
+          [
+            "Friends at a party or a class in the room",
+            "Face Roulette from a group photo"
+          ],
+          [
+            "More than a few dozen entries",
+            "Random number generator with a numbered list"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How to keep the draw fair",
+      "list": [
+        "Show the screen to everyone before you spin.",
+        "Spin once and accept the result; agree on re-spins before you start.",
+        "For several winners, remove each winner and spin again so nobody wins twice.",
+        "Keep a screenshot of the result if the pick matters (prizes, rotas)."
+      ],
+      "paragraphs": []
+    },
+    {
+      "heading": "Random name picker with no repeats",
+      "paragraphs": [
+        "To draw several names without anyone being picked twice (a speaking order, a draft order, several prize winners), remove each winner from the wheel before the next spin. Keep spinning until the wheel is empty and you have a complete random order."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: pick a random name",
+    "intro": "Works for any list of names.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the Custom spinner",
+        "text": "In Spinner Wheel Names, choose the custom wheel."
+      },
+      {
+        "name": "Type the names",
+        "text": "Add one name per entry. Each gets its own colored slice."
+      },
+      {
+        "name": "Spin the wheel",
+        "text": "Tap Spin and let the wheel stop on its own."
+      },
+      {
+        "name": "Announce the winner",
+        "text": "The name under the pointer is the pick. Remove it and spin again if you need more than one."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Name picker tips",
+    "items": [
+      "Use first names plus an initial when two people share a name.",
+      "For a group you pick from often (a team, a class), keep the wheel instead of retyping it.",
+      "Skip typing for people in the room: Face Roulette builds the draw from their faces."
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is the best random name picker app for iPhone?",
+      "answer": "One that is quick to set up and that everyone can watch. Spinner Wheel Names adds a feature most name pickers lack: Face Roulette, which picks from the faces in a group photo."
+    },
+    {
+      "question": "Can I pick more than one name?",
+      "answer": "Yes. Spin, note the winner, remove that name and spin again for the next one."
+    },
+    {
+      "question": "Is the name picker truly random?",
+      "answer": "Every name gets an equal slice, so each has the same chance on every spin."
+    },
+    {
+      "question": "Can I use it to set a random order, like a draft order?",
+      "answer": "Yes. Spin, write down the name, remove it, and repeat. The order in which names come up is your random draft or speaking order."
+    }
+  ],
+  "related": [
+    "pick-a-random-person-from-a-group-photo",
+    "random-student-picker-for-the-classroom",
+    "pick-a-giveaway-winner-on-iphone"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

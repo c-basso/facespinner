@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title>Flip a Coin on iPhone: Heads or Tails for Yes or No</title>
+    <meta
+      name="description"
+      content="No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed."
+    />
+    <!-- App Store Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6747451527" />
+    <!-- Core SEO -->
+    <meta name="keywords" content="flip a coin, heads or tails, coin flip app, yes or no, coin toss, virtual coin flip, yes or no generator" />
+    <meta name="author" content="c-basso" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <link rel="canonical" href="https://facespinner.com/guides/flip-a-coin-heads-or-tails/" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM / AI summary of this site"
+    />
+
+    <!-- Alternate Language Links -->
+    
+    <link rel="alternate" hreflang="en" href="https://facespinner.com/guides/flip-a-coin-heads-or-tails/" />
+    
+    <link rel="alternate" hreflang="x-default" href="https://facespinner.com/guides/flip-a-coin-heads-or-tails/" />
+
+    <!-- PWA & Theming -->
+    <meta name="theme-color" content="#ff2e7e" />
+    <meta name="msapplication-TileColor" content="#ff2e7e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Flip a coin on iPhone: heads or tails, yes or no" />
+    <meta property="og:description" content="No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed." />
+    <meta property="og:image" content="https://facespinner.com/site_preview.png" />
+    <meta property="og:image:alt" content="Coin flip in Spinner Wheel Names showing Heads, the Flip Coin button and heads/tails statistics" />
+    <meta property="og:image:width" content="1026" />
+    <meta property="og:image:height" content="539" />
+    <meta property="og:logo" content="https://facespinner.com/img/logo.webp" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://facespinner.com/guides/flip-a-coin-heads-or-tails/" />
+    <meta property="og:site_name" content="Spinner Wheel Names" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://facespinner.com/guides/flip-a-coin-heads-or-tails/" />
+    <meta name="twitter:title" content="Flip a coin on iPhone: heads or tails, yes or no" />
+    <meta name="twitter:description" content="No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed." />
+    <meta name="twitter:image" content="https://facespinner.com/site_preview.png" />
+    <meta name="twitter:image:width" content="1026" />
+    <meta name="twitter:image:height" content="539" />
+
+    <link rel="preconnect" href="https://apps.apple.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://mc.yandex.ru" />
+    <link rel="dns-prefetch" href="https://apps.apple.com" />
+    <link rel="dns-prefetch" href="https://mc.yandex.ru" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/img/favicon.svg" color="#ff2e7e" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png" />
+    <!-- Application Name -->
+    <meta name="application-name" content="Spinner Wheel Names – Pick People & Options Fair" />
+
+    <link
+      rel="stylesheet"
+      href="/style.css?v=1792595276907"
+    />
+    <script>document.documentElement.classList.add('js');</script>
+    <!-- dev-links: on localhost / LAN dev servers, point absolute site links at the local copy (no effect in production) -->
+    <script>
+      (function () {
+        var h = location.hostname;
+        var isDev = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || h === '0.0.0.0' ||
+          /\.(local|localhost|test)$/.test(h) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(h);
+        if (!isDev) return;
+        var SITE = 'https://facespinner.com';
+        var sel = 'a[href^="' + SITE + '"]';
+        function fix(root) {
+          root.querySelectorAll(sel).forEach(function (a) {
+            a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+          });
+        }
+        document.addEventListener('DOMContentLoaded', function () { fix(document); });
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest(sel);
+          if (a) a.setAttribute('href', a.getAttribute('href').slice(SITE.length) || '/');
+        }, true);
+      })();
+    </script>
+
+  </head>
+  <body class="page-guide">
+      <header class="site-header">
+        <a class="brand" href="https://facespinner.com/">
+          <img class="brand-icon" src="/img/logo.webp" alt="" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-name">Spinner Wheel Names</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="https://facespinner.com/#screenshots">Screenshots</a>
+          <a href="https://facespinner.com/#how-it-works">How it works</a>
+          <a href="https://facespinner.com/guides/">Guides</a>
+          <a href="https://facespinner.com/#faq">FAQ</a>
+          <a class="nav-store" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+        </nav>
+        <a class="header-cta" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer" aria-label="Download Spinner Wheel Names on the App Store">
+          <svg width="14" height="17" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+          <span>App Store</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </header>
+
+
+    <main id="main" class="guide-layout">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://facespinner.com/">Home</a></li>
+          <li><a href="https://facespinner.com/guides/">Guides</a></li>
+          <li aria-current="page">Flip a coin: heads or tails</li>
+        </ol>
+      </nav>
+
+      <article class="guide-article">
+        <header class="guide-header">
+          <p class="guide-tag">Coin flip</p>
+          <h1>Flip a coin on iPhone: heads or tails, yes or no</h1>
+          <p class="guide-meta">
+            Updated <time datetime="2026-10-21">October 21, 2026</time>, 3 min read
+          </p>
+          <div class="quick-answer">
+            <p class="quick-answer-label">Quick answer</p>
+            <p>Open the coin flip (Yes or No) tool in Spinner Wheel Names and tap Flip Coin. The coin lands on Heads or Tails with equal 50/50 odds, and the app keeps a running count of heads and tails. Decide before you flip which side means yes.</p>
+          </div>
+        </header>
+
+        <div class="guide-body">
+          
+          <p>Heads or tails is the classic way to settle a two-way choice, but few people carry coins any more. A virtual coin flip gives the same 50/50 answer on your phone, and everyone can watch the result.</p>
+          
+          <p>It is also a surprisingly good decision trick: if you feel disappointed by the answer, you have just found out what you actually wanted.</p>
+          
+
+          
+          <figure class="guide-figure">
+            <img src="/img/screenshots/4.webp" alt="Coin flip in Spinner Wheel Names showing Heads, the Flip Coin button and heads/tails statistics" width="460" height="995" loading="lazy" decoding="async" />
+            <figcaption>Flip a coin: Heads or Tails, with a running count.</figcaption>
+          </figure>
+          
+          
+
+          
+          <section class="guide-section" id="good-questions-for-a-coin-flip">
+            <h2>Good questions for a coin flip</h2>
+            
+            
+            
+            
+            <ul>
+              <li>Should we order in tonight?</li><li>Who kicks off: team A or team B?</li><li>Do I go to the gym today?</li><li>Which of two movies do we watch?</li>
+            </ul>
+            
+            
+            
+            
+          </section>
+          
+          <section class="guide-section" id="is-a-virtual-coin-flip-fair">
+            <h2>Is a virtual coin flip fair?</h2>
+            
+            <p>Yes: heads and tails have the same chance on every flip, and previous flips do not change the next one. The statistics panel shows how many heads and tails you have thrown, which is handy for best-of-three games.</p>
+            
+            
+            
+            
+          </section>
+          
+          <section class="guide-section" id="more-than-two-options">
+            <h2>More than two options?</h2>
+            
+            <p>When the choice is pizza, sushi or tacos, a coin is not enough. Put the options on a custom wheel instead, as in the food wheel guide.</p>
+            
+            
+            
+            
+          </section>
+          
+
+          
+          <section class="guide-section guide-steps" id="steps">
+            <h2>Step by step: flip a coin</h2>
+            <p>Ten seconds, start to finish.</p>
+            <ol class="steps steps-vertical">
+              
+              <li id="step-1">
+                <span class="step-n">1</span>
+                <div>
+                  <h3>Open the coin flip</h3>
+                  <p>In Spinner Wheel Names, choose the Yes or No coin flip.</p>
+                </div>
+              </li>
+              
+              <li id="step-2">
+                <span class="step-n">2</span>
+                <div>
+                  <h3>Call it</h3>
+                  <p>Say out loud which side means yes (or who takes heads).</p>
+                </div>
+              </li>
+              
+              <li id="step-3">
+                <span class="step-n">3</span>
+                <div>
+                  <h3>Tap Flip Coin</h3>
+                  <p>The coin lands on Heads or Tails. The statistics below keep count of every flip.</p>
+                </div>
+              </li>
+              
+            </ol>
+            <div class="inline-cta">
+              <img src="/img/app-icon.webp" alt="" width="64" height="64" loading="lazy" decoding="async" />
+              <div class="inline-cta-copy">
+                <p class="inline-cta-title">Do it in Spinner Wheel Names</p>
+                <p>Free on the App Store. Pick a tool, add the players, spin.</p>
+              </div>
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+            </div>
+          </section>
+          
+
+          
+          <section class="guide-section">
+            <h2>Tips</h2>
+            <ul class="tips">
+              <li>Agree before the flip that the answer is final.</li><li>Best of three? Use the heads/tails count and tap Reset before a new game.</li><li>Use a coin flip for small decisions, not important ones.</li>
+            </ul>
+          </section>
+          
+
+          
+          <section class="guide-section guide-faq">
+            <h2>Questions people also ask</h2>
+            <div class="faq-list faq-list-single">
+              
+              <article class="faq-item">
+                <h3 class="faq-q">Is a phone coin flip 50/50?</h3>
+                <p class="faq-a">Yes. Heads and tails have equal chances on every flip, just like a fair coin.</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">How do I use heads or tails for a yes or no question?</h3>
+                <p class="faq-a">Decide before flipping that heads means yes and tails means no, then tap Flip Coin.</p>
+              </article>
+              
+              <article class="faq-item">
+                <h3 class="faq-q">Is there a free coin flip app?</h3>
+                <p class="faq-a">Spinner Wheel Names is a free download and includes a coin flip alongside a spinning wheel, Face Roulette, Finger Roulette and a random number generator.</p>
+              </article>
+              
+            </div>
+          </section>
+          
+
+          <p class="guide-disclaimer">Spinner Wheel Names is a random picker for fun and everyday decisions. It is not meant for regulated lotteries or gambling.</p>
+        </div>
+      </article>
+
+      <aside class="guide-aside">
+        <div class="app-card">
+          <img src="/img/app-icon.webp" alt="Spinner Wheel Names app icon" width="80" height="80" loading="lazy" decoding="async" />
+          <p class="app-card-name">Spinner Wheel Names</p>
+          <p class="app-card-sub">Pick People & Options Fair. Entertainment app for iPhone.</p>
+          
+              <a
+                class="store-button"
+                href="https://apps.apple.com/app/id6747451527"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Spinner Wheel Names on the App Store"
+              >
+                <svg
+                  class="store-button-icon"
+                  width="20"
+                  height="24"
+                  viewBox="14 8 14 26"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"
+                  />
+                  <path
+                    fill="currentColor"
+                    d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"
+                  />
+                </svg>
+                <span>Download on the App Store</span>
+              </a>
+
+          <p class="app-card-note">Free, optional in-app purchases</p>
+          <img class="app-card-qr" src="/img/app-store-qr.png" alt="QR code linking to Spinner Wheel Names on the App Store" width="96" height="96" loading="lazy" decoding="async" />
+        </div>
+        
+        <nav class="related" aria-label="Related guides">
+          <p class="related-title">Related guides</p>
+          <ul>
+            
+            <li><a href="https://facespinner.com/guides/what-should-i-eat-wheel/"><span class="related-tag">Food wheel</span>What to eat wheel</a></li>
+            
+            <li><a href="https://facespinner.com/guides/finger-chooser-who-goes-first/"><span class="related-tag">Finger Roulette</span>Finger chooser: who goes first</a></li>
+            
+            <li><a href="https://facespinner.com/guides/spin-the-wheel-app-for-iphone/"><span class="related-tag">Spin the wheel</span>Spin the wheel on iPhone</a></li>
+            
+          </ul>
+          <a class="pill-link" href="https://facespinner.com/guides/">All guides</a>
+        </nav>
+        
+      </aside>
+    </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a class="footer-logo" href="https://facespinner.com/">
+              <img src="/img/logo.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <span>Spinner Wheel Names</span>
+            </a>
+            <p class="footer-tagline">A fair random picker for iPhone: Face Roulette, custom wheels, finger chooser, coin flip and random numbers.</p>
+            <a class="footer-store" href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer" aria-label="Download Spinner Wheel Names on the App Store">
+              <svg width="15" height="18" viewBox="14 8 14 26" aria-hidden="true"><path fill="currentColor" d="M24.99671,19.88935a5.14625,5.14625,0,0,1,2.45058-4.31771,5.26776,5.26776,0,0,0-4.15039-2.24376c-1.74624-.1833-3.43913,1.04492-4.329,1.04492-.90707,0-2.27713-1.02672-3.75247-.99637a5.52735,5.52735,0,0,0-4.65137,2.8367c-2.01111,3.482-.511,8.59939,1.41551,11.414.96388,1.37823,2.09037,2.91774,3.56438,2.86315,1.4424-.05983,1.98111-.91977,3.7222-.91977,1.72494,0,2.23035.91977,3.73427.88506,1.54777-.02512,2.52292-1.38435,3.453-2.77563a11.39931,11.39931,0,0,0,1.579-3.21589A4.97284,4.97284,0,0,1,24.99671,19.88935Z"/><path fill="currentColor" d="M22.15611,11.47681a5.06687,5.06687,0,0,0,1.159-3.62989,5.15524,5.15524,0,0,0-3.33555,1.72582,4.82131,4.82131,0,0,0-1.18934,3.4955A4.26259,4.26259,0,0,0,22.15611,11.47681Z"/></svg>
+              <span>Download on the App Store</span>
+            </a>
+          </div>
+
+          <nav class="footer-col" aria-label="App">
+            <p class="footer-col-title">App</p>
+            <ul>
+              <li><a href="https://facespinner.com/#screenshots">Screenshots</a></li>
+              <li><a href="https://facespinner.com/#how-it-works">How it works</a></li>
+              <li><a href="https://facespinner.com/#faq">FAQ</a></li>
+              <li><a href="https://apps.apple.com/app/id6747451527" target="_blank" rel="noopener noreferrer">App Store listing</a></li>
+            </ul>
+          </nav>
+
+          
+          <nav class="footer-col footer-col-guides" aria-label="Popular guides">
+            <p class="footer-col-title">Popular guides</p>
+            <ul>
+              
+              <li><a href="https://facespinner.com/guides/spin-the-wheel-app-for-iphone/">Spin the wheel on iPhone</a></li>
+              
+              <li><a href="https://facespinner.com/guides/random-name-picker-wheel/">Random name picker wheel</a></li>
+              
+              <li><a href="https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/">Pick a person from a photo</a></li>
+              
+              <li><a href="https://facespinner.com/guides/finger-chooser-who-goes-first/">Finger chooser: who goes first</a></li>
+              
+              <li><a href="https://facespinner.com/guides/random-student-picker-for-the-classroom/">Random student picker</a></li>
+              
+              <li><a href="https://facespinner.com/guides/pick-a-giveaway-winner-on-iphone/">Pick a giveaway winner</a></li>
+              
+              <li><a class="footer-all" href="https://facespinner.com/guides/">All guides</a></li>
+            </ul>
+          </nav>
+          
+
+          <nav class="footer-col" aria-label="Legal">
+            <p class="footer-col-title">Legal</p>
+            <ul>
+              <li><a href="/privacy.html">Privacy Policy</a></li>
+              <li><a href="/terms.html">Terms of Use</a></li>
+              <li><a href="https://apps.apple.com/developer/id1239180595" target="_blank" rel="noopener noreferrer">More apps by c-basso</a></li>
+            </ul>
+          </nav>
+
+          
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 c-basso, makers of Spinner Wheel Names</p>
+          <p>Updated <time datetime="2026-10-21">October 21, 2026</time></p>
+        </div>
+      </footer>
+
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Article","headline":"Flip a coin on iPhone: heads or tails, yes or no","description":"No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed.","image":["https://facespinner.com/img/screenshots/4.webp"],"author":{"@type":"Organization","name":"c-basso","url":"https://facespinner.com/","logo":{"@type":"ImageObject","url":"https://facespinner.com/img/logo.webp"}},"publisher":{"@type":"Organization","name":"c-basso","url":"https://facespinner.com/","logo":{"@type":"ImageObject","url":"https://facespinner.com/img/logo.webp"}},"datePublished":"2026-10-21","dateModified":"2026-10-21","mainEntityOfPage":"https://facespinner.com/guides/flip-a-coin-heads-or-tails/","inLanguage":"en","about":{"@type":"MobileApplication","name":"Spinner Wheel Names","url":"https://facespinner.com/","operatingSystem":"iOS"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"HowTo","name":"Step by step: flip a coin","description":"Ten seconds, start to finish.","image":"https://facespinner.com/img/screenshots/4.webp","totalTime":"PT10S","inLanguage":"en","tool":[{"@type":"HowToTool","name":"Spinner Wheel Names"}],"step":[{"@type":"HowToStep","position":1,"name":"Open the coin flip","text":"In Spinner Wheel Names, choose the Yes or No coin flip.","url":"https://facespinner.com/guides/flip-a-coin-heads-or-tails/#step-1"},{"@type":"HowToStep","position":2,"name":"Call it","text":"Say out loud which side means yes (or who takes heads).","url":"https://facespinner.com/guides/flip-a-coin-heads-or-tails/#step-2"},{"@type":"HowToStep","position":3,"name":"Tap Flip Coin","text":"The coin lands on Heads or Tails. The statistics below keep count of every flip.","url":"https://facespinner.com/guides/flip-a-coin-heads-or-tails/#step-3"}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is a phone coin flip 50/50?","acceptedAnswer":{"@type":"Answer","text":"Yes. Heads and tails have equal chances on every flip, just like a fair coin."}},{"@type":"Question","name":"How do I use heads or tails for a yes or no question?","acceptedAnswer":{"@type":"Answer","text":"Decide before flipping that heads means yes and tails means no, then tap Flip Coin."}},{"@type":"Question","name":"Is there a free coin flip app?","acceptedAnswer":{"@type":"Answer","text":"Spinner Wheel Names is a free download and includes a coin flip alongside a spinning wheel, Face Roulette, Finger Roulette and a random number generator."}}]}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebPage","name":"Flip a Coin on iPhone: Heads or Tails for Yes or No","url":"https://facespinner.com/guides/flip-a-coin-heads-or-tails/","description":"No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed.","dateModified":"2026-10-21","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Spinner Wheel Names","url":"https://facespinner.com/"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facespinner.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://facespinner.com/guides/"},{"@type":"ListItem","position":3,"name":"Flip a coin on iPhone: heads or tails, yes or no","item":"https://facespinner.com/guides/flip-a-coin-heads-or-tails/"}]}
+    </script>
+
+    <script src="/site.js?v=1792595276907" defer></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+  (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+  })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105103240', 'ym');
+
+  ym(105103240, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/105103240" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+  </body>
+</html>

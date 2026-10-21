@@ -1,0 +1,107 @@
+{
+  "priority": 11,
+  "keyword": "what should I eat wheel",
+  "keywords": "what should i eat wheel, food wheel, food spinner, what to eat for dinner wheel, restaurant picker wheel, dinner decider",
+  "title": "What Should I Eat? Spin a Food Wheel to Decide Dinner",
+  "description": "Cannot decide what to eat? Put your options on a food wheel and spin. Ideas for dinner, takeout and restaurant wheels, plus how to set one up on iPhone.",
+  "h1": "What should I eat? Let a food wheel decide",
+  "eyebrow": "Food wheel",
+  "card_title": "What to eat wheel",
+  "card_summary": "Your favourite dinners or restaurants on a wheel, one spin to decide.",
+  "quick_answer": "Add your options (pizza, sushi, tacos, home-cooked pasta, the new place down the street) to a Custom spinner in Spinner Wheel Names and tap Spin. The wheel picks one at random, which ends the \"I don't mind, you choose\" loop. Keep the wheel and reuse it every night.",
+  "intro": [
+    "\"What do you want to eat?\" \"I don't know, what do you want?\" is one of the most common deadlocks in any household. A food wheel breaks it: you agree on the options, the wheel picks, and nobody has to take responsibility for the choice."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Food wheel with dinner options in Spinner Wheel Names",
+    "caption": "A dinner wheel you can reuse every night."
+  },
+  "sections": [
+    {
+      "heading": "Food wheel ideas",
+      "table": {
+        "head": [
+          "Wheel",
+          "Example slices"
+        ],
+        "rows": [
+          [
+            "Takeout",
+            "Pizza, sushi, burgers, Thai, Indian, tacos"
+          ],
+          [
+            "Cook at home",
+            "Pasta, stir-fry, soup, salad bowl, omelette, curry"
+          ],
+          [
+            "Restaurants nearby",
+            "Your 6–10 favourite local places"
+          ],
+          [
+            "Breakfast",
+            "Pancakes, eggs, oatmeal, smoothie, toast"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "heading": "Rules that keep everyone happy",
+      "list": [
+        "Only put options on the wheel that everyone is fine with.",
+        "Allow one veto per person per week.",
+        "Remove last night's winner to keep variety."
+      ],
+      "paragraphs": []
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: build a food wheel",
+    "intro": "One minute, reusable every night.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the Custom spinner",
+        "text": "In Spinner Wheel Names, start a custom wheel."
+      },
+      {
+        "name": "Add the food options",
+        "text": "One dish, cuisine or restaurant per slice."
+      },
+      {
+        "name": "Spin",
+        "text": "Tap Spin and order or cook what it lands on."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Keep separate wheels for takeout and cooking at home.",
+      "Two people undecided between two dishes? Use the coin flip (Yes or No).",
+      "Add a wildcard slice like \"try something new\"."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I decide what to eat?",
+      "answer": "Agree on a short list of options everyone likes, put them on a wheel, and spin once."
+    },
+    {
+      "question": "Is there a food decision app?",
+      "answer": "Spinner Wheel Names works as one: make a custom food wheel and spin it whenever you cannot decide."
+    },
+    {
+      "question": "Can I make one option more likely?",
+      "answer": "Add it to the wheel twice; it then has two slices and twice the chance."
+    }
+  ],
+  "related": [
+    "chore-wheel-app",
+    "flip-a-coin-heads-or-tails",
+    "spin-the-wheel-app-for-iphone"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

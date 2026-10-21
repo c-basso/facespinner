@@ -1,0 +1,126 @@
+{
+  "priority": 1,
+  "keyword": "spin the wheel app",
+  "keywords": "spin the wheel app, spinner wheel app, spin the wheel iphone, wheel spinner app, random wheel app, picker wheel app",
+  "title": "Spin the Wheel App for iPhone: Make a Custom Wheel Free",
+  "description": "Make your own spin-the-wheel on iPhone with names, dares or food, then spin to pick. Plus Face Roulette: pick from the faces in a photo. Free iPhone app.",
+  "h1": "Spin the wheel on iPhone: make a custom wheel in under a minute",
+  "eyebrow": "Spin the wheel",
+  "card_title": "Spin the wheel on iPhone",
+  "card_summary": "Build a custom wheel of names or options and spin it in seconds, no browser needed.",
+  "quick_answer": "Install Spinner Wheel Names (free on the App Store), open the Custom spinner, type your entries (names, dares, food, chores, prizes), give each one a color and tap Spin. The wheel slows down and lands on one entry for everyone to see. For a group of people you can skip typing entirely: Face Roulette picks from the faces in a group photo.",
+  "intro": [
+    "\"Spin the wheel\" is the fastest way to settle a choice that nobody wants to make: who goes first, what to eat, which dare comes next. Website wheels work, but on a phone they mean a browser tab, tiny text fields and ads between you and the spin.",
+    "An app keeps the wheel one tap away, works the same every time, and lets you pass the phone around the table. This guide shows how to set up a wheel on iPhone and which kind of wheel fits which situation."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Custom spinner wheel in Spinner Wheel Names with colored segments for each option",
+    "caption": "The Custom spinner: every entry gets its own colored slice."
+  },
+  "sections": [
+    {
+      "heading": "Which wheel do you need?",
+      "paragraphs": [
+        "Spinner Wheel Names has five pickers. Choose the one that matches what you are deciding:"
+      ],
+      "table": {
+        "head": [
+          "You want to…",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Pick from your own list (names, food, dares, chores)",
+            "Custom spinner"
+          ],
+          [
+            "Pick a person who is in the room, without typing names",
+            "Face Roulette"
+          ],
+          [
+            "Decide who goes first in a few seconds",
+            "Finger Roulette"
+          ],
+          [
+            "Get a simple yes or no",
+            "coin flip (Yes or No)"
+          ],
+          [
+            "Draw a number for a raffle or game",
+            "Random number generator"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Is a spin the wheel app fair?",
+      "paragraphs": [
+        "On a wheel where every slice is the same size, every entry has the same chance on every spin. The result is shown on one screen that everybody watches, which is the real reason a wheel ends arguments: nobody has to trust the person holding the slips.",
+        "If you want one option to be more likely (for example a favourite restaurant), add it twice. If you want to avoid repeats, remove the winner before the next spin."
+      ]
+    },
+    {
+      "heading": "App vs website wheel",
+      "paragraphs": [
+        "Website wheels are fine on a laptop. On iPhone, an app opens instantly, keeps your wheels ready for next time, and adds tools a website cannot do well, like Face Roulette (picks one face from a group photo) and Finger Roulette (everyone touches the screen at once)."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: make and spin a custom wheel",
+    "intro": "Takes about a minute the first time.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Install Spinner Wheel Names",
+        "text": "Download it free from the App Store and open it."
+      },
+      {
+        "name": "Open the Custom spinner",
+        "text": "Choose the custom wheel from the list of tools."
+      },
+      {
+        "name": "Add your entries",
+        "text": "Type each name or option and pick a color for it. Short labels read best on the wheel."
+      },
+      {
+        "name": "Spin",
+        "text": "Tap Spin. The wheel slows down and lands on one entry under the pointer."
+      },
+      {
+        "name": "Spin again or edit",
+        "text": "Spin again for the next pick, or edit the list (remove the winner to avoid repeats)."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips for a better wheel",
+    "items": [
+      "Keep labels to one or two words so they stay readable on smaller slices.",
+      "Use contrasting colors for neighbouring slices so the result is obvious from across the table.",
+      "For a group in the same room, try Face Roulette: one photo replaces typing every name."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is there a free spin the wheel app for iPhone?",
+      "answer": "Yes. Spinner Wheel Names is a free download on the App Store. Some features are unlocked with optional in-app purchases shown on the listing."
+    },
+    {
+      "question": "Can I make a wheel with my own options?",
+      "answer": "Yes. The Custom spinner takes any entries you type (names, dares, food, chores, prizes) and lets you color each slice."
+    },
+    {
+      "question": "What if my list is very long?",
+      "answer": "Labels get small on a crowded wheel. For large groups, Face Roulette or a numbered list with the random number generator is easier to read."
+    }
+  ],
+  "related": [
+    "random-name-picker-wheel",
+    "pick-a-random-person-from-a-group-photo",
+    "truth-or-dare-spin-the-wheel"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

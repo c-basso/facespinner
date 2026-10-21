@@ -1,0 +1,116 @@
+{
+  "priority": 6,
+  "keyword": "random name picker for contest",
+  "keywords": "random name picker for contest, giveaway winner picker, pick a giveaway winner, raffle picker app, instagram giveaway picker, random winner generator",
+  "title": "Pick a Giveaway Winner on iPhone: Random Name Picker",
+  "description": "Run a fair giveaway draw on iPhone: put the entrants on a wheel or number the entries and draw a random number. Record the spin so followers trust the result.",
+  "h1": "How to pick a giveaway or contest winner at random",
+  "eyebrow": "Giveaways",
+  "card_title": "Pick a giveaway winner",
+  "card_summary": "A transparent draw for contests, raffles and social media giveaways.",
+  "quick_answer": "Collect the eligible entrants, then either type their names into a wheel in Spinner Wheel Names and spin, or number the entries (1, 2, 3…) and draw with the random number generator. Screen-record the draw and post it, so entrants can see the winner was picked at random.",
+  "intro": [
+    "A giveaway only builds trust if people believe the draw was fair. The simplest proof is showing it: a wheel that visibly lands on a name, or a random number that matches a numbered list everyone can check.",
+    "Spinner Wheel Names does not read comments from Instagram or TikTok, so you prepare the list yourself. In return you get a draw you can film and share."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/5.webp",
+    "alt": "Random number generator in Spinner Wheel Names with a minimum and maximum range",
+    "caption": "For big giveaways, number the entries and draw a random number."
+  },
+  "sections": [
+    {
+      "heading": "Wheel or random number?",
+      "table": {
+        "head": [
+          "Entries",
+          "Method"
+        ],
+        "rows": [
+          [
+            "Up to a few dozen",
+            "Wheel of names (Custom spinner)"
+          ],
+          [
+            "Hundreds of comments or tickets",
+            "Numbered list + random number generator"
+          ],
+          [
+            "A room full of people at an event",
+            "Face Roulette or Finger Roulette"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "heading": "Preparing a fair entry list",
+      "list": [
+        "Write down your rules (deadline, one entry per person, country limits).",
+        "Copy the eligible entries into a list and remove duplicates.",
+        "Number the list if you will use the random number generator.",
+        "Publish or keep the list so the result can be checked."
+      ],
+      "ordered": true,
+      "paragraphs": []
+    },
+    {
+      "heading": "Follow the platform rules",
+      "paragraphs": [
+        "Instagram, TikTok and local laws have rules for promotions (for example, no purchase necessary and an official-rules statement). Check them before you announce a giveaway; the app only makes the draw itself random."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: draw a winner",
+    "intro": "Start screen recording before the first step.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Prepare the list",
+        "text": "Collect eligible entries and remove duplicates."
+      },
+      {
+        "name": "Choose the method",
+        "text": "Few entries: type them into the Custom spinner. Many entries: number them and open the random number generator with that range."
+      },
+      {
+        "name": "Draw on camera",
+        "text": "Spin the wheel or generate the number while screen recording."
+      },
+      {
+        "name": "Announce and keep proof",
+        "text": "Post the recording with the winner and keep the numbered list."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Draw one or two backup winners in case the first does not reply.",
+      "Never re-spin because you dislike the result; that destroys trust.",
+      "Say in the post which tool you used for the draw."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I pick a random winner from Instagram comments?",
+      "answer": "Copy the eligible commenters into a numbered list, then draw a number from 1 to the last entry with the random number generator and match it to the list."
+    },
+    {
+      "question": "Can I pick several winners?",
+      "answer": "Yes: spin or draw again for each prize, skipping or removing anyone who has already won."
+    },
+    {
+      "question": "Is a wheel draw legally valid?",
+      "answer": "The draw is random, but promotion rules depend on your country and platform. Check them before running a giveaway."
+    }
+  ],
+  "related": [
+    "random-number-generator-1-to-100",
+    "random-name-picker-wheel",
+    "spin-the-wheel-app-for-iphone"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

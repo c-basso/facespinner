@@ -1,0 +1,101 @@
+{
+  "priority": 3,
+  "keyword": "pick a random person from a photo",
+  "keywords": "face roulette, pick a random person from a photo, random person picker, face picker app, random face picker, choose a random person in a group",
+  "title": "Pick a Random Person From a Group Photo (Face Roulette)",
+  "description": "Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step.",
+  "h1": "How to pick a random person from a group photo",
+  "eyebrow": "Face Roulette",
+  "card_title": "Pick a person from a photo",
+  "card_summary": "One group photo, every face in the draw, one spin. No typing names.",
+  "quick_answer": "Use Face Roulette in Spinner Wheel Names: take a photo of the group, the app cuts out each face as an entry, then tap Spin and one face is highlighted as the pick. It is the fastest random person picker when everyone is in the same room, because nobody has to type or spell names.",
+  "intro": [
+    "Typing ten names into a wheel takes longer than the decision itself. When the people are standing in front of you, a photo already contains everything the picker needs: one face per person.",
+    "Face Roulette turns that photo into a picker made of faces. It is the feature facespinner.com is named after, and it is especially good for parties, classrooms and team meetings."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/1.webp",
+    "alt": "Face Roulette in Spinner Wheel Names with a group photo and the selected face highlighted",
+    "caption": "Face Roulette: every face in the photo is an entry; one is highlighted."
+  },
+  "sections": [
+    {
+      "heading": "Why picking from faces works better than names",
+      "paragraphs": [
+        "People recognise themselves instantly, so the result needs no explanation. There are no typos or nicknames to argue about, and nobody who was in the photo can be \"forgotten\" off the list. It is also more fun: the moment the highlight stops on a face gets a reaction a name never does."
+      ]
+    },
+    {
+      "heading": "Getting a good photo for Face Roulette",
+      "list": [
+        "Make sure every face is visible and roughly facing the camera.",
+        "Use decent light; very dark or backlit photos make faces harder to find.",
+        "Fit everyone in one frame. For a large group, step back or ask people to stand in rows.",
+        "Check that every person appears as a face before you spin."
+      ],
+      "paragraphs": []
+    },
+    {
+      "heading": "Where people use it",
+      "list": [
+        "Parties: who takes the next dare, who picks the music.",
+        "Classrooms: which student answers, presents or goes first.",
+        "Work: who runs the stand-up, takes notes or presents a demo.",
+        "Family: who washes up or chooses the movie."
+      ],
+      "paragraphs": []
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: Face Roulette",
+    "intro": "Everyone needs to be in the photo.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open Face Roulette",
+        "text": "Install Spinner Wheel Names from the App Store and choose Face Roulette."
+      },
+      {
+        "name": "Take the group photo",
+        "text": "Frame everyone so each face is clearly visible, and take the photo."
+      },
+      {
+        "name": "Check the faces",
+        "text": "Each face from the photo appears as an entry. Make sure nobody is missing."
+      },
+      {
+        "name": "Spin",
+        "text": "Tap Spin. One face is highlighted: that person is picked."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Taking the photo in front of everyone shows the draw is fair.",
+      "If someone is missing from the faces, retake the photo with better light or a clearer angle.",
+      "For remote groups, use the Custom spinner with typed names instead."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Do I need to type names for Face Roulette?",
+      "answer": "No. The faces in the photo are the entries, which is the whole point of the feature."
+    },
+    {
+      "question": "What if a face is not detected?",
+      "answer": "Retake the photo with everyone facing the camera in better light, or use the Custom spinner with typed names."
+    },
+    {
+      "question": "Does Face Roulette identify people?",
+      "answer": "No. It only finds where the faces are in your photo so it can use them as entries; it does not recognise who anyone is."
+    }
+  ],
+  "related": [
+    "random-name-picker-wheel",
+    "random-student-picker-for-the-classroom",
+    "finger-chooser-who-goes-first"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

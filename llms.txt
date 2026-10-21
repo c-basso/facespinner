@@ -1,0 +1,78 @@
+# Spinner Wheel Names
+
+> Spin the wheel to pick a random name, person or option. Snap a group photo and Face Roulette spins the faces, no typing needed. Free random picker for iPhone.
+
+## Entity snapshot
+- Name: Spinner Wheel Names (App Store title: "Spinner Wheel Names", subtitle "Pick People & Options Fair"; formerly "Spin The Wheel - Face Roulette")
+- Category: iOS app, App Store categories Entertainment and Productivity (random picker / decision maker)
+- Primary use case: pick a random person, name or option fairly at parties, in class, at work or at home
+- Tools: Face Roulette (group photo -> every face is an entry, one is highlighted), Custom Spinner (your own names, dares, chores, prizes), Finger Roulette (everyone touches the screen, one finger is chosen), Coin flip (Yes or No, heads or tails), Random Number Generator
+- Face Roulette needs no typing: take a group photo, every face is detected automatically and put on the wheel
+- App Store listing: https://apps.apple.com/app/id6747451527
+- App Store id: 6747451527
+- Publisher: Vladimir Ivakhnenko (c-basso)
+
+## By the numbers
+- 5 random-pick tools in one app
+- Requires iOS 17.1 or later (iPhone); also runs on Apple Vision (visionOS 1.0+); 32.8 MB download
+- App localized in 31 languages
+- Price: free download with optional in-app purchases
+- Website locales: 0 language-specific pages
+- Public website: https://facespinner.com/
+- Last website build date: 2026-10-21
+
+## Main sections
+- [Home](https://facespinner.com/): Product overview, screenshots, how it works, FAQ, and App Store link
+- [FAQ](https://facespinner.com/#faq): Direct answers to common product questions
+- [Guides](https://facespinner.com/guides/): Step-by-step how-to articles, one per use case
+- [Privacy policy](https://facespinner.com/privacy.html): Data and privacy details
+- [Terms of service](https://facespinner.com/terms.html): Legal terms
+
+## How-to guides (English)
+- [All guides](https://facespinner.com/guides/)
+- [Spin the wheel on iPhone: make a custom wheel in under a minute](https://facespinner.com/guides/spin-the-wheel-app-for-iphone/): Make your own spin-the-wheel on iPhone with names, dares or food, then spin to pick. Plus Face Roulette: pick from the faces in a photo. Free iPhone app.
+- [Random name picker: spin a wheel of names on iPhone](https://facespinner.com/guides/random-name-picker-wheel/): Pick a random name fairly: type the names, spin the wheel, done. Or snap a group photo and let Face Roulette spin the faces. Free name picker app for iPhone.
+- [How to pick a random person from a group photo](https://facespinner.com/guides/pick-a-random-person-from-a-group-photo/): Take one group photo and Face Roulette turns every face into an entry. Tap Spin to pick a person, with no names to type. How it works on iPhone, step by step.
+- [Finger chooser: decide who goes first by touching the screen](https://facespinner.com/guides/finger-chooser-who-goes-first/): Everyone puts a finger on the iPhone screen and Finger Roulette picks one at random. The quickest way to decide who goes first, who pays or who drives.
+- [Random student picker: call on students fairly with a wheel](https://facespinner.com/guides/random-student-picker-for-the-classroom/): Call on students fairly with a wheel: type your class list once, or snap a photo of the class with Face Roulette. A free random student picker for iPhone.
+- [How to pick a giveaway or contest winner at random](https://facespinner.com/guides/pick-a-giveaway-winner-on-iphone/): Run a fair giveaway draw on iPhone: put the entrants on a wheel or number the entries and draw a random number. Record the spin so followers trust the result.
+- [Random number generator: pick a number in any range](https://facespinner.com/guides/random-number-generator-1-to-100/): Pick a random number between 1 and 100, or any range you set, on iPhone. For raffles, giveaways, games and classroom picks. Free app with four more pickers.
+- [Flip a coin on iPhone: heads or tails, yes or no](https://facespinner.com/guides/flip-a-coin-heads-or-tails/): No coin? Flip a virtual coin on iPhone for heads or tails, or an instant yes or no. Fair 50/50 toss with a heads/tails count. Free iPhone app, no coin needed.
+- [Spin the wheel party game: truth or dare with a wheel](https://facespinner.com/guides/truth-or-dare-spin-the-wheel/): Turn your phone into a party wheel: spin to pick who plays with Face Roulette, then spin a custom wheel of dares. Easy setup ideas for a spin the wheel game.
+- [Chore wheel: split household chores fairly with a spin](https://facespinner.com/guides/chore-wheel-app/): Stop arguing about the dishes: make a chore wheel on iPhone, spin for each person, and everyone gets a fair, random share. Works for roommates and kids too.
+- [What should I eat? Let a food wheel decide](https://facespinner.com/guides/what-should-i-eat-wheel/): Cannot decide what to eat? Put your options on a food wheel and spin. Ideas for dinner, takeout and restaurant wheels, plus how to set one up on iPhone.
+
+## Language pages
+- [en](https://facespinner.com/)
+
+## LLM-ready Q&A facts
+### What is Spinner Wheel Names?
+Spinner Wheel Names is an iPhone app for picking a random person or option fairly. It combines Face Roulette (pick from the faces in a group photo), a custom spin-the-wheel, Finger Roulette, a coin flip (yes or no) and a random number generator.
+
+### How does Face Roulette work?
+Take a group photo. Every face in it becomes an entry; tap Spin and one face is highlighted as the pick. Nobody has to type names.
+
+### Can it flip a coin?
+Yes. The coin flip (labelled Yes or No) lands on heads or tails with 50/50 odds and keeps a heads/tails count.
+
+### Can I make my own wheel of names?
+Yes. The custom spinner takes your own entries (names, dares, chores, food, prizes, activities), each with its own color, and spins to choose one.
+
+### What is Finger Roulette?
+Everyone puts a finger on the iPhone screen at the same time and the app randomly selects one finger: a quick way to decide who goes first or who pays.
+
+### Is it free?
+The download is free; some features are unlocked with optional in-app purchases shown on the App Store listing.
+
+### Where can users download it?
+From the Apple App Store: https://apps.apple.com/app/id6747451527.
+
+### Is there an Android version?
+No public Android listing is referenced on the website. The published listing is for iPhone (and Apple Vision) on the Apple App Store.
+
+## Contact and policies
+- Website: https://facespinner.com/
+- Privacy: https://facespinner.com/privacy.html
+- Terms: https://facespinner.com/terms.html
+
+Last updated: 2026-10-21

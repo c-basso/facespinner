@@ -1,0 +1,108 @@
+{
+  "priority": 10,
+  "keyword": "chore wheel",
+  "keywords": "chore wheel, chore spinner, chore wheel app, who does the dishes, chore picker, family chore wheel, roommate chore wheel",
+  "title": "Chore Wheel App: Spin to Split Chores Fairly at Home",
+  "description": "Stop arguing about the dishes: make a chore wheel on iPhone, spin for each person, and everyone gets a fair, random share. Works for roommates and kids too.",
+  "h1": "Chore wheel: split household chores fairly with a spin",
+  "eyebrow": "Chores",
+  "card_title": "Chore wheel",
+  "card_summary": "A spin decides who washes up, takes out the trash or vacuums.",
+  "quick_answer": "Create a wheel of chores in Spinner Wheel Names (dishes, trash, vacuuming, laundry…) and let each person spin in turn; or make a wheel of names and spin once per chore. Every slice has the same chance, so nobody can say the split was unfair.",
+  "intro": [
+    "Chore charts break down because someone always feels they got the worst job. A chore wheel replaces the negotiation with a random spin that everyone watches, and kids in particular accept a wheel far more easily than a parent assigning tasks.",
+    "You can spin chores for people, or people for chores. Both are explained below."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Custom wheel of household chores in Spinner Wheel Names",
+    "caption": "A chore wheel: every chore gets an equal slice."
+  },
+  "sections": [
+    {
+      "heading": "Two ways to run a chore wheel",
+      "table": {
+        "head": [
+          "Method",
+          "How",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Chores on the wheel",
+            "Each person spins once and does the chore it lands on (remove it after)",
+            "Families with kids"
+          ],
+          [
+            "People on the wheel",
+            "Spin once per chore; the name it lands on does it",
+            "Roommates, couples"
+          ],
+          [
+            "Face Roulette",
+            "Snap the household, spin for each chore",
+            "No typing, fun for kids"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "heading": "Make it stick",
+      "list": [
+        "Spin at the same time each week, for example Sunday evening.",
+        "Give a big chore two slices only if everyone agrees.",
+        "Let a person swap a chore only with someone willing to trade."
+      ],
+      "paragraphs": []
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: weekly chore spin",
+    "intro": "Two minutes once a week.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "List the chores",
+        "text": "Open the Custom spinner and add one entry per chore."
+      },
+      {
+        "name": "Spin for each person",
+        "text": "Each person taps Spin and takes the chore it lands on."
+      },
+      {
+        "name": "Remove assigned chores",
+        "text": "Remove each chore once assigned so nobody gets it twice."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Keep the chore wheel for next week instead of retyping it.",
+      "Make it fun with a bonus slice like \"free pass\".",
+      "Use the coin flip (Yes or No) for \"do we clean today or tomorrow?\""
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is a chore wheel?",
+      "answer": "A wheel with chores or names on it that you spin to assign household tasks at random, so the split feels fair."
+    },
+    {
+      "question": "Is there a chore wheel app?",
+      "answer": "Spinner Wheel Names lets you build a custom chore wheel on iPhone and spin it whenever you need."
+    },
+    {
+      "question": "How do I stop someone getting the same chore twice?",
+      "answer": "Remove each chore from the wheel after it is assigned."
+    }
+  ],
+  "related": [
+    "what-should-i-eat-wheel",
+    "random-name-picker-wheel",
+    "flip-a-coin-heads-or-tails"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}

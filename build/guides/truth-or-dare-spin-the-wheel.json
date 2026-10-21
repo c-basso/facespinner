@@ -1,0 +1,91 @@
+{
+  "priority": 9,
+  "keyword": "spin the wheel game",
+  "keywords": "spin the wheel game, truth or dare wheel, party spin wheel, dare wheel, party wheel game, party games app",
+  "title": "Truth or Dare Spin the Wheel: Party Game on iPhone",
+  "description": "Turn your phone into a party wheel: spin to pick who plays with Face Roulette, then spin a custom wheel of dares. Easy setup ideas for a spin the wheel game.",
+  "h1": "Spin the wheel party game: truth or dare with a wheel",
+  "eyebrow": "Party game",
+  "card_title": "Truth or dare wheel",
+  "card_summary": "Spin to pick the player, spin again for the dare.",
+  "quick_answer": "Use two wheels in Spinner Wheel Names: Face Roulette (one photo of the group) picks who plays, and a Custom spinner filled with dares or \"Truth / Dare\" picks what they do. Spin both, play, repeat. Finger Roulette is a quick alternative for picking the player.",
+  "intro": [
+    "A spinning wheel makes any party game feel like a game show: everyone watches the wheel slow down and the room reacts. It also removes the awkwardness of someone choosing who gets the dare.",
+    "Here is how to set up a spin the wheel game on your iPhone in a couple of minutes."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/1.webp",
+    "alt": "Face Roulette highlighting one face from a group photo to pick the next player",
+    "caption": "Face Roulette picks the player; a custom wheel picks the dare."
+  },
+  "sections": [
+    {
+      "heading": "Wheel ideas for a party",
+      "list": [
+        "Truth or dare: a wheel with two slices, \"Truth\" and \"Dare\".",
+        "Dare wheel: 8–12 light dares (sing a chorus, do an impression, speak in an accent).",
+        "Category wheel for quizzes: movies, music, sport, history.",
+        "Mini challenges: 10 push-ups, a tongue twister, draw with your eyes closed."
+      ],
+      "paragraphs": []
+    },
+    {
+      "heading": "Keep it fun for everyone",
+      "paragraphs": [
+        "Agree on a \"pass\" rule, keep dares safe and legal, and skip anything that could embarrass someone in front of people they do not know well."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: set up the game",
+    "intro": "Two minutes before the party.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Make the dare wheel",
+        "text": "In the Custom spinner, add your dares or \"Truth\" and \"Dare\"."
+      },
+      {
+        "name": "Take the group photo",
+        "text": "Open Face Roulette and snap everyone playing."
+      },
+      {
+        "name": "Spin for the player",
+        "text": "Spin Face Roulette to choose who goes."
+      },
+      {
+        "name": "Spin for the task",
+        "text": "Switch to the dare wheel and spin."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Party tips",
+    "items": [
+      "Mirror the phone to the TV for a bigger audience.",
+      "Refresh the dare wheel between rounds so it stays surprising.",
+      "Use Finger Roulette when the group changes too often for a photo."
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is a spin the wheel game?",
+      "answer": "Any game where a wheel decides who plays or what happens next, such as truth or dare, quiz categories or party challenges."
+    },
+    {
+      "question": "Can I write my own dares?",
+      "answer": "Yes. The Custom spinner takes any text, so you can add your own dares or questions."
+    },
+    {
+      "question": "How do I pick the player without typing names?",
+      "answer": "Use Face Roulette with a group photo, or Finger Roulette where everyone touches the screen."
+    }
+  ],
+  "related": [
+    "pick-a-random-person-from-a-group-photo",
+    "finger-chooser-who-goes-first",
+    "spin-the-wheel-app-for-iphone"
+  ],
+  "published": "2026-10-21",
+  "updated": "2026-10-21"
+}
