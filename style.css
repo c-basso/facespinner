@@ -15,11 +15,14 @@
   --mist: #f4f2fa;
   --line: #e4e0f0;
 
-  --pink: #ff2e7e;
-  --blue: #2f80ff;
+  /* Pink and blue are dark enough for white text on them (and pink for text on white): WCAG AA 4.5:1. */
+  --pink: #dc0052;
+  --blue: #0d6bff;
   --violet: #8a3ffc;
   --orange: #ff8a1f;
   --green: #14b866;
+  /* Orange and green panels are too light for white text: they carry ink text; green text on paper uses this. */
+  --green-text: #0b7f45;
   --sun: #ffd23f;
 
   --font-display: "Fredoka", "Figtree", ui-rounded, system-ui, sans-serif;
@@ -571,7 +574,7 @@ p {
 }
 
 .download-price strong {
-  color: var(--green);
+  color: var(--green-text);
 }
 
 .download-actions {
@@ -668,8 +671,8 @@ p {
 .tool-pink { background: var(--pink); }
 .tool-blue { background: var(--blue); }
 .tool-violet { background: var(--violet); }
-.tool-orange { background: var(--orange); }
-.tool-green { background: var(--green); }
+.tool-orange { background: var(--orange); color: var(--ink); }
+.tool-green { background: var(--green); color: var(--ink); }
 
 .tool-name {
   align-self: flex-start;
@@ -875,9 +878,9 @@ p {
 .guide-list li:nth-child(5n + 3) .guide-tag,
 .hub-grid li:nth-child(5n + 3) .guide-tag { background: var(--violet); }
 .guide-list li:nth-child(5n + 4) .guide-tag,
-.hub-grid li:nth-child(5n + 4) .guide-tag { background: var(--orange); }
+.hub-grid li:nth-child(5n + 4) .guide-tag { background: var(--orange); color: var(--ink); }
 .guide-list li:nth-child(5n + 5) .guide-tag,
-.hub-grid li:nth-child(5n + 5) .guide-tag { background: var(--green); }
+.hub-grid li:nth-child(5n + 5) .guide-tag { background: var(--green); color: var(--ink); }
 
 .guide-list .guide-tag {
   grid-row: 1 / span 2;

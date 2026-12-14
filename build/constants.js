@@ -193,7 +193,7 @@ const SITE_CONTENT_UPDATED_ISO = '2026-10-21';
 const SHARED_SITE_META = {
     author: 'c-basso',
     app_store_id: String(APP_ID),
-    theme_color: '#ff2e7e',
+    theme_color: '#dc0052',
     apple_mobile_web_app_status_bar_style: 'default',
     og_image_width: '1026',
     og_image_height: '539',
