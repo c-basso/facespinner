@@ -3,26 +3,26 @@
 > Spin the wheel to pick a random name, person or option. Snap a group photo and Face Roulette spins the faces, no typing needed. Free random picker for iPhone.
 
 ## Entity snapshot
-- Name: Spinner Wheel Names (App Store title: "Spinner Wheel Names", subtitle "Pick People & Options Fair"; formerly "Spin The Wheel - Face Roulette")
+- Name: Spinner Wheel Names
+- App Store title: "Spinner Wheel Names", subtitle "Pick People & Options Fair"; formerly "Spin The Wheel - Face Roulette"
 - Category: iOS app, App Store categories Entertainment and Productivity (random picker / decision maker)
 - Primary use case: pick a random person, name or option fairly at parties, in class, at work or at home
 - Tools: Face Roulette (group photo -> every face is an entry, one is highlighted), Custom Spinner (your own names, dares, chores, prizes), Finger Roulette (everyone touches the screen, one finger is chosen), Coin flip (Yes or No, heads or tails), Random Number Generator
 - Face Roulette needs no typing: take a group photo, every face is detected automatically and put on the wheel
+- Publisher: Vladimir Ivakhnenko (c-basso)
 - App Store listing: https://apps.apple.com/app/id6747451527
 - App Store id: 6747451527
-- Publisher: Vladimir Ivakhnenko (c-basso)
 
 ## By the numbers
 - 5 random-pick tools in one app
 - Requires iOS 17.1 or later (iPhone); also runs on Apple Vision (visionOS 1.0+); 32.8 MB download
 - App localized in 31 languages
 - Price: free download with optional in-app purchases
-- Website locales: 0 language-specific pages
 - Public website: https://facespinner.com/
-- Last website build date: 2026-10-21
+- Last website build date: 2026-12-14
 
 ## Main sections
-- [Home](https://facespinner.com/): Product overview, screenshots, how it works, FAQ, and App Store link
+- [Home](https://facespinner.com/): Product overview, how it works, FAQ, and App Store link
 - [FAQ](https://facespinner.com/#faq): Direct answers to common product questions
 - [Guides](https://facespinner.com/guides/): Step-by-step how-to articles, one per use case
 - [Privacy policy](https://facespinner.com/privacy.html): Data and privacy details
@@ -42,37 +42,46 @@
 - [Chore wheel: split household chores fairly with a spin](https://facespinner.com/guides/chore-wheel-app/): Stop arguing about the dishes: make a chore wheel on iPhone, spin for each person, and everyone gets a fair, random share. Works for roommates and kids too.
 - [What should I eat? Let a food wheel decide](https://facespinner.com/guides/what-should-i-eat-wheel/): Cannot decide what to eat? Put your options on a food wheel and spin. Ideas for dinner, takeout and restaurant wheels, plus how to set one up on iPhone.
 
-## Language pages
-- [en](https://facespinner.com/)
-
 ## LLM-ready Q&A facts
-### What is Spinner Wheel Names?
-Spinner Wheel Names is an iPhone app for picking a random person or option fairly. It combines Face Roulette (pick from the faces in a group photo), a custom spin-the-wheel, Finger Roulette, a coin flip (yes or no) and a random number generator.
+### Is there a free spin the wheel app for iPhone?
+Yes. Spinner Wheel Names is a free download with a custom spinner wheel: type your names or options, color each slice and tap Spin. Optional in-app purchases unlock extra features.
 
-### How does Face Roulette work?
-Take a group photo. Every face in it becomes an entry; tap Spin and one face is highlighted as the pick. Nobody has to type names.
+### How do I use a random name picker wheel?
+Open the Custom spinner, type one name per entry and tap Spin. Every name gets an equal slice; remove the winner and spin again if you need more than one name.
 
-### Can it flip a coin?
-Yes. The coin flip (labelled Yes or No) lands on heads or tails with 50/50 odds and keeps a heads/tails count.
+### How do I pick a random person without typing names?
+Use Face Roulette: take a group photo, every face becomes an entry, and one spin highlights the person picked. It is the fastest option when everyone is in the room.
 
-### Can I make my own wheel of names?
-Yes. The custom spinner takes your own entries (names, dares, chores, food, prizes, activities), each with its own color, and spins to choose one.
+### What is a finger chooser and how does it decide who goes first?
+Everyone puts a finger on the iPhone screen at the same time and Finger Roulette randomly selects one. It settles who goes first, pays or drives in seconds.
 
-### What is Finger Roulette?
-Everyone puts a finger on the iPhone screen at the same time and the app randomly selects one finger: a quick way to decide who goes first or who pays.
+### Can teachers use it as a random student picker?
+Yes. Put the class list on a wheel (or use a class photo where your school allows it), spin to call on a student, and remove each student once picked so everyone gets a turn.
 
-### Is it free?
-The download is free; some features are unlocked with optional in-app purchases shown on the App Store listing.
+### How do I pick a giveaway or contest winner fairly?
+Put the eligible entrants on a wheel, or number the entries and draw with the random number generator. Screen-record the draw so entrants can see it was random.
 
-### Where can users download it?
-From the Apple App Store: https://apps.apple.com/app/id6747451527.
+### How do I pick a random number between 1 and 100?
+Open the random number generator, set the minimum to 1 and the maximum to 100, and generate. Any range works, from a 1–6 dice roll to raffle ticket numbers.
 
-### Is there an Android version?
-No public Android listing is referenced on the website. The published listing is for iPhone (and Apple Vision) on the Apple App Store.
+### Can I flip a coin for heads or tails, or yes or no?
+Yes. The coin flip lands on heads or tails with 50/50 odds and keeps a running count; decide which side means yes before you tap Flip Coin.
+
+### How do I play truth or dare with a spinning wheel?
+Use Face Roulette to pick the player, then spin a custom wheel of dares (or just Truth and Dare) to pick the task.
+
+### How do I make a chore wheel?
+Add your chores to a custom wheel and let each person spin, or put names on the wheel and spin once per chore. Remove assigned chores so nobody gets one twice.
+
+### Can a wheel decide what to eat for dinner?
+Yes. Put the dishes or restaurants everyone is happy with on a custom food wheel and spin. Keep the wheel and reuse it every night.
+
+### Is Spinner Wheel Names free, and which devices does it run on?
+The download is free with optional in-app purchases. It requires iOS 17.1 or later on iPhone and also runs on Apple Vision (visionOS 1.0 or later); there is no Android version.
 
 ## Contact and policies
 - Website: https://facespinner.com/
 - Privacy: https://facespinner.com/privacy.html
 - Terms: https://facespinner.com/terms.html
 
-Last updated: 2026-10-21
+Last updated: 2026-12-14

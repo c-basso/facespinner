@@ -1,0 +1,69 @@
+{
+  "pages": {
+    "guide:en:chore-wheel-app": {
+      "hash": "ef464d879b908318b4eb3c3a3bbd6e97e902e3eb",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:finger-chooser-who-goes-first": {
+      "hash": "13e5dc1b872f335b7ead70c6b41dc33b4900645f",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:flip-a-coin-heads-or-tails": {
+      "hash": "04575961529de33654a1647edb069bb9315478a6",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:pick-a-giveaway-winner-on-iphone": {
+      "hash": "69873b49d3b711f8a3d05c9cf253bdd05967f747",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:pick-a-random-person-from-a-group-photo": {
+      "hash": "413cb3419540c663a8fe9001fb72dce8f23c326b",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:random-name-picker-wheel": {
+      "hash": "a4d58e9ff37e424f377f5e3a5644dd6cf9d05437",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:random-number-generator-1-to-100": {
+      "hash": "1d4414489e9ff45df9a7ed8847abf2c857840df8",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:random-student-picker-for-the-classroom": {
+      "hash": "96e0ac8c34fe01693dca3dfb0c92fd9b5fd7d890",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:spin-the-wheel-app-for-iphone": {
+      "hash": "e63f1ed49931de8421453fb60866d31a156ac919",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:truth-or-dare-spin-the-wheel": {
+      "hash": "7afab77fe8baccbc89e9a1ad8e880786bacd969d",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "guide:en:what-should-i-eat-wheel": {
+      "hash": "3eddf0d26474234fbdb6b35cb68ea3788bf26914",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "home:en": {
+      "hash": "c2c3b1b1149a6bb1784bc3ea9ea527b7fc0f1383",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    },
+    "hub:en": {
+      "hash": "304107cc6bf15b4594aa28f0a7d8b978874acdd6",
+      "date": "2026-12-14",
+      "published": "2026-10-21"
+    }
+  }
+}

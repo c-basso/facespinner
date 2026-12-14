@@ -5,7 +5,7 @@ browser) and the iTunes Lookup API. Captured 2026-10-21. Icon and screenshots in
 downloaded from this listing (originals: 1024px icon, 920px-wide screenshots).
 
 This file is the single source of truth for on-site copy about the app. Keep claims on the
-website (build/en.json, llms.txt section in build/build.js) consistent with what is listed here.
+website (build/en.json, `llms` facts in build/en.json) consistent with what is listed here.
 
 ## Identity
 

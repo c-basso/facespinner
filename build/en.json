@@ -499,17 +499,17 @@
           {
             "@type": "HowToStep",
             "name": "Pick a tool",
-            "text": "Open Spinner Wheel Names and choose Face Roulette, the custom spinner, Finger Roulette, the coin flip or the random number generator."
+            "text": "Pick a tool: Face Roulette, the custom spinner, Finger Roulette, the coin flip or the number generator."
           },
           {
             "@type": "HowToStep",
             "name": "Add the players",
-            "text": "Snap a group photo, type your names and options, or have everyone put a finger on the screen."
+            "text": "Add the players: snap a group photo, type your names and options, or have everyone put a finger on the screen."
           },
           {
             "@type": "HowToStep",
             "name": "Spin",
-            "text": "Tap Spin. The wheel lands on one person or option for everyone to see."
+            "text": "Spin. The wheel slows down and lands on one person or option for everyone to see."
           }
         ]
       }
@@ -522,5 +522,21 @@
   "compare_section": {
     "title": "Names in a hat vs a website wheel vs Spinner Wheel Names",
     "intro": "Three common ways to pick someone at random, and what each one takes."
+  },
+  "llms": {
+    "entity": [
+      "App Store title: \"Spinner Wheel Names\", subtitle \"Pick People & Options Fair\"; formerly \"Spin The Wheel - Face Roulette\"",
+      "Category: iOS app, App Store categories Entertainment and Productivity (random picker / decision maker)",
+      "Primary use case: pick a random person, name or option fairly at parties, in class, at work or at home",
+      "Tools: Face Roulette (group photo -> every face is an entry, one is highlighted), Custom Spinner (your own names, dares, chores, prizes), Finger Roulette (everyone touches the screen, one finger is chosen), Coin flip (Yes or No, heads or tails), Random Number Generator",
+      "Face Roulette needs no typing: take a group photo, every face is detected automatically and put on the wheel",
+      "Publisher: Vladimir Ivakhnenko (c-basso)"
+    ],
+    "numbers": [
+      "5 random-pick tools in one app",
+      "Requires iOS 17.1 or later (iPhone); also runs on Apple Vision (visionOS 1.0+); 32.8 MB download",
+      "App localized in 31 languages",
+      "Price: free download with optional in-app purchases"
+    ]
   }
 }
